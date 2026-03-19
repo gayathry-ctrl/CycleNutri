@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History - CycleNutri</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-brand">CycleNutri</div>
+            <div class="nav-links">
+                <a href="/dashboard">Dashboard</a>
+                <a href="/cycle">Cycle</a>
+                <a href="/symptoms">Symptoms</a>
+                <a href="/lifestyle">Lifestyle</a>
+                <a href="/history" class="active">History</a>
+                <a href="/logout" class="logout-btn">Logout</a>
+            </div>
+        </nav>
+
+        <main class="history-section">
+            <h2>History</h2>
+            <p class="description">Your previous records.</p>
+
+            <div id="loadingSpinner" class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading...</p>
+            </div>
+
+            <div id="historyContent" class="history-content hidden">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <span class="summary-label">Records</span>
+                        <strong id="totalRecords">0</strong>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Avg cycle</span>
+                        <strong id="avgCycleLength">-</strong>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Avg symptoms</span>
+                        <strong id="avgSymptoms">-</strong>
+                    </div>
+                    <div class="summary-card">
+                        <span class="summary-label">Regularity</span>
+                        <strong id="regularityRate">-</strong>
+                    </div>
+                </div>
+
+                <div class="insights-panel">
+                    <h3>Notes</h3>
+                    <ul id="historyInsights" class="insight-list"></ul>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Cycle Length</h3>
+                    <canvas id="cycleLengthChart"></canvas>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Symptoms</h3>
+                    <canvas id="symptomChart"></canvas>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Variation</h3>
+                    <canvas id="variationChart"></canvas>
+                </div>
+
+                <div class="table-container">
+                    <h3>Recent Records</h3>
+                    <table id="historyTable" class="history-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Cycle Length</th>
+                                <th>Variation</th>
+                                <th>Phase</th>
+                                <th>Prediction</th>
+                                <th>Symptom Score</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historyTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div id="noDataMessage" class="no-data-message hidden">
+                <p>No history yet.</p>
+                <p>Start by <a href="/cycle">adding cycle data</a>.</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>CycleNutri &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/history.js') }}"></script>
+</body>
+</html>

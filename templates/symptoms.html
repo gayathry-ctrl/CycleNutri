@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symptoms - CycleNutri</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-brand">CycleNutri</div>
+            <div class="nav-links">
+                <a href="/dashboard">Dashboard</a>
+                <a href="/cycle">Cycle</a>
+                <a href="/symptoms" class="active">Symptoms</a>
+                <a href="/lifestyle">Lifestyle</a>
+                <a href="/history">History</a>
+                <a href="/logout" class="logout-btn">Logout</a>
+            </div>
+        </nav>
+
+        <main class="form-section">
+            <div class="form-card polished-form-card wide-form-card">
+                <div class="step-header polished-step-header">
+                    <span class="step-pill">Step 2 of 3</span>
+                    <h2>Log Symptoms</h2>
+                    <p class="description">Select the symptoms you have.</p>
+                </div>
+
+                <div id="message" class="message hidden"></div>
+
+                <form id="symptomsForm">
+                    <section class="form-panel">
+                        <div class="panel-heading">
+                            <div><h3>Physical</h3></div>
+                        </div>
+                        <div class="symptom-grid">
+                            <div class="form-group"><label for="cramps">Cramps</label><select id="cramps" name="cramps" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="bloating">Bloating</label><select id="bloating" name="bloating" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="fatigue">Fatigue</label><select id="fatigue" name="fatigue" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="headache">Headache</label><select id="headache" name="headache" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="acne">Acne</label><select id="acne" name="acne" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="breast_tenderness">Breast Tenderness</label><select id="breast_tenderness" name="breast_tenderness" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="back_pain">Back Pain</label><select id="back_pain" name="back_pain" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="nausea">Nausea</label><select id="nausea" name="nausea" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="dizziness">Dizziness</label><select id="dizziness" name="dizziness" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="joint_pain">Joint Pain</label><select id="joint_pain" name="joint_pain" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                        </div>
+                    </section>
+
+                    <section class="form-panel">
+                        <div class="panel-heading">
+                            <div><h3>Mood</h3></div>
+                        </div>
+                        <div class="symptom-grid compact-symptom-grid">
+                            <div class="form-group"><label for="mood_swings">Mood Swings</label><select id="mood_swings" name="mood_swings" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="anxiety">Anxiety</label><select id="anxiety" name="anxiety" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="irritability">Irritability</label><select id="irritability" name="irritability" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            <div class="form-group"><label for="depression">Low Mood</label><select id="depression" name="depression" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                        </div>
+                    </section>
+
+                    <section class="form-panel split-panel">
+                        <div>
+                            <div class="panel-heading small-panel-heading"><div><h3>Sleep</h3></div></div>
+                            <div class="symptom-grid compact-symptom-grid">
+                                <div class="form-group"><label for="insomnia">Insomnia</label><select id="insomnia" name="insomnia" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                                <div class="form-group"><label for="excessive_sleepiness">Excessive Sleepiness</label><select id="excessive_sleepiness" name="excessive_sleepiness" class="form-control"><option value="0">None</option><option value="1">Mild</option><option value="2">Moderate</option><option value="3">Severe</option></select></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="panel-heading small-panel-heading"><div><h3>Cravings</h3></div></div>
+                            <div class="form-group craving-field">
+                                <label for="cravings">What are you craving?</label>
+                                <input type="text" id="cravings" name="cravings" placeholder="Optional" class="form-control">
+                            </div>
+                        </div>
+                    </section>
+
+                    <button type="submit" class="btn btn-primary btn-block polished-submit-btn">Save</button>
+                </form>
+
+                <div class="form-nav polished-form-nav">
+                    <p><a href="/cycle">Previous: Cycle</a></p>
+                    <p>Next: <a href="/lifestyle">Lifestyle</a></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>CycleNutri &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/symptoms.js') }}"></script>
+</body>
+</html>

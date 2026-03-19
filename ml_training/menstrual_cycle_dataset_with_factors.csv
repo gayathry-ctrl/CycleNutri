@@ -1,0 +1,896 @@
+User ID,Age,BMI,Stress Level,Exercise Frequency,Sleep Hours,Diet,Cycle Start Date,Cycle Length,Period Length,Next Cycle Start Date,Symptoms,irregularity
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,26,7,52:34.9,Headache,Regular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,32,5,52:34.9,Fatigue,Regular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,41,7,52:34.9,Fatigue,Highly Irregular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,27,3,52:34.9,Fatigue,Regular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,42,5,52:34.9,Cramps,Highly Irregular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,41,5,52:34.9,Fatigue,Highly Irregular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,31,4,52:34.9,Headache,Regular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,48,7,52:34.9,Fatigue,Highly Irregular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,29,3,52:34.9,Fatigue,Regular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,47,4,52:34.9,Headache,Highly Irregular
+1,18,29.28,2,Moderate,5.4,Low Carb,52:34.9,42,4,52:34.9,Mood Swings,Highly Irregular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,26,4,52:34.9,Bloating,Regular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,34,6,52:34.9,Bloating,Mildly Irregular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,38,7,52:34.9,Fatigue,Mildly Irregular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,29,4,52:34.9,Mood Swings,Regular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,34,5,52:34.9,Bloating,Mildly Irregular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,31,7,52:34.9,Fatigue,Regular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,34,4,52:34.9,Mood Swings,Mildly Irregular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,47,7,52:34.9,Mood Swings,Highly Irregular
+2,34,29.57,4,Low,5.4,Low Carb,52:34.9,37,5,52:34.9,Headache,Mildly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,50,4,52:34.9,Cramps,Highly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,40,4,52:34.9,Cramps,Highly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,25,5,52:34.9,Cramps,Regular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,38,3,52:34.9,Headache,Mildly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,40,3,52:34.9,Bloating,Highly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,49,3,52:34.9,Headache,Highly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,28,3,52:34.9,Mood Swings,Regular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,37,5,52:34.9,Fatigue,Mildly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,49,6,52:34.9,Headache,Highly Irregular
+3,22,29.44,1,Moderate,8.6,Vegetarian,52:34.9,46,4,52:34.9,Bloating,Highly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,38,3,52:34.9,Cramps,Mildly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,43,6,52:34.9,Mood Swings,Highly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,40,6,52:34.9,Fatigue,Highly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,39,5,52:34.9,Headache,Highly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,31,5,52:34.9,Cramps,Regular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,49,4,52:34.9,Bloating,Highly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,48,4,52:34.9,Mood Swings,Highly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,36,4,52:34.9,Bloating,Mildly Irregular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,29,5,52:34.9,Fatigue,Regular
+4,25,25.68,2,Moderate,8.3,Vegetarian,52:34.9,49,6,52:34.9,Mood Swings,Highly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,46,7,52:34.9,Fatigue,Highly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,45,7,52:34.9,Fatigue,Highly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,38,5,52:34.9,Headache,Mildly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,28,6,52:34.9,Bloating,Regular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,30,5,52:34.9,Mood Swings,Regular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,36,6,52:34.9,Bloating,Mildly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,37,6,52:34.9,Cramps,Mildly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,38,5,52:34.9,Fatigue,Mildly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,47,5,52:34.9,Bloating,Highly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,43,3,52:34.9,Fatigue,Highly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,40,6,52:34.9,Bloating,Highly Irregular
+5,25,25.27,1,High,6.3,Low Carb,52:34.9,32,3,52:34.9,Mood Swings,Regular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,30,7,52:34.9,Bloating,Regular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,39,6,52:34.9,Mood Swings,Highly Irregular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,38,3,52:34.9,Bloating,Mildly Irregular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,26,5,52:34.9,Cramps,Regular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,35,4,52:34.9,Headache,Mildly Irregular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,50,5,52:34.9,Bloating,Highly Irregular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,46,6,52:34.9,Bloating,Highly Irregular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,25,5,52:34.9,Cramps,Regular
+6,44,25.87,5,Low,6.1,Low Carb,52:34.9,34,5,52:34.9,Fatigue,Mildly Irregular
+7,25,28.98,5,Moderate,7.5,Balanced,52:34.9,40,4,52:34.9,Cramps,Highly Irregular
+7,25,28.98,5,Moderate,7.5,Balanced,52:34.9,26,5,52:34.9,Bloating,Regular
+7,25,28.98,5,Moderate,7.5,Balanced,52:34.9,42,6,52:34.9,Cramps,Highly Irregular
+7,25,28.98,5,Moderate,7.5,Balanced,52:34.9,38,6,52:34.9,Bloating,Mildly Irregular
+7,25,28.98,5,Moderate,7.5,Balanced,52:34.9,42,3,52:34.9,Bloating,Highly Irregular
+7,25,28.98,5,Moderate,7.5,Balanced,52:34.9,47,3,52:34.9,Fatigue,Highly Irregular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,25,7,52:34.9,Bloating,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,25,7,52:34.9,Cramps,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,25,5,52:34.9,Cramps,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,28,3,52:34.9,Fatigue,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,48,6,52:34.9,Headache,Highly Irregular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,29,4,52:34.9,Fatigue,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,26,6,52:34.9,Fatigue,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,27,4,52:34.9,Bloating,Regular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,47,4,52:34.9,Headache,Highly Irregular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,35,5,52:34.9,Bloating,Mildly Irregular
+8,37,24.14,4,Moderate,5.1,Low Carb,52:34.9,35,4,52:34.9,Bloating,Mildly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,30,4,52:34.9,Cramps,Regular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,33,6,52:34.9,Bloating,Mildly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,29,7,52:34.9,Headache,Regular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,29,4,52:34.9,Fatigue,Regular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,35,6,52:34.9,Bloating,Mildly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,28,5,52:34.9,Bloating,Regular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,41,7,52:34.9,Headache,Highly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,40,6,52:34.9,Headache,Highly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,47,3,52:34.9,Bloating,Highly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,29,3,52:34.9,Mood Swings,Regular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,37,6,52:34.9,Mood Swings,Mildly Irregular
+9,24,25.2,1,High,5.7,Balanced,52:34.9,28,4,52:34.9,Mood Swings,Regular
+10,33,22.99,3,High,7.1,Vegetarian,52:34.9,43,5,52:34.9,Cramps,Highly Irregular
+10,33,22.99,3,High,7.1,Vegetarian,52:34.9,30,5,52:34.9,Cramps,Regular
+10,33,22.99,3,High,7.1,Vegetarian,52:34.9,47,3,52:34.9,Fatigue,Highly Irregular
+10,33,22.99,3,High,7.1,Vegetarian,52:34.9,42,5,52:34.9,Bloating,Highly Irregular
+10,33,22.99,3,High,7.1,Vegetarian,52:34.9,37,6,52:34.9,Headache,Mildly Irregular
+10,33,22.99,3,High,7.1,Vegetarian,52:34.9,38,7,52:34.9,Bloating,Mildly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,43,3,52:34.9,Fatigue,Highly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,44,7,52:34.9,Headache,Highly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,42,5,52:34.9,Mood Swings,Highly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,28,3,52:34.9,Mood Swings,Regular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,28,3,52:34.9,Bloating,Regular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,36,5,52:34.9,Cramps,Mildly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,43,4,52:34.9,Headache,Highly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,27,4,52:34.9,Headache,Regular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,38,4,52:34.9,Mood Swings,Mildly Irregular
+11,20,28.33,5,Low,5.8,High Sugar,52:34.9,26,6,52:34.9,Mood Swings,Regular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,37,4,52:34.9,Headache,Mildly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,31,4,52:34.9,Cramps,Regular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,38,6,52:34.9,Headache,Mildly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,47,5,52:34.9,Mood Swings,Highly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,41,5,52:34.9,Cramps,Highly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,49,4,52:34.9,Mood Swings,Highly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,39,4,52:34.9,Mood Swings,Highly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,30,3,52:34.9,Mood Swings,Regular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,38,7,52:34.9,Headache,Mildly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,40,4,52:34.9,Fatigue,Highly Irregular
+12,29,29.49,4,High,5.5,High Sugar,52:34.9,50,3,52:34.9,Mood Swings,Highly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,46,3,52:34.9,Cramps,Highly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,30,6,52:34.9,Mood Swings,Regular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,35,6,52:34.9,Bloating,Mildly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,25,3,52:34.9,Fatigue,Regular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,35,4,52:34.9,Bloating,Mildly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,48,7,52:34.9,Cramps,Highly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,41,7,52:34.9,Bloating,Highly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,41,7,52:34.9,Headache,Highly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,48,7,52:34.9,Bloating,Highly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,35,5,52:34.9,Fatigue,Mildly Irregular
+13,35,22.46,3,Moderate,8.6,High Sugar,52:34.9,28,5,52:34.9,Headache,Regular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,40,3,52:34.9,Cramps,Highly Irregular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,39,6,52:34.9,Headache,Highly Irregular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,27,6,52:34.9,Mood Swings,Regular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,33,3,52:34.9,Cramps,Mildly Irregular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,46,3,52:34.9,Fatigue,Highly Irregular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,32,6,52:34.9,Mood Swings,Regular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,40,4,52:34.9,Cramps,Highly Irregular
+14,26,19.22,2,Low,6.2,High Sugar,52:34.9,28,6,52:34.9,Fatigue,Regular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,42,6,52:34.9,Cramps,Highly Irregular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,33,6,52:34.9,Mood Swings,Mildly Irregular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,34,4,52:34.9,Mood Swings,Mildly Irregular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,45,7,52:34.9,Fatigue,Highly Irregular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,27,7,52:34.9,Fatigue,Regular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,47,3,52:34.9,Mood Swings,Highly Irregular
+15,39,26.63,5,High,7.0,Balanced,52:34.9,36,6,52:34.9,Bloating,Mildly Irregular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,35,3,52:34.9,Bloating,Mildly Irregular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,44,7,52:34.9,Mood Swings,Highly Irregular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,26,3,52:34.9,Cramps,Regular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,28,4,52:34.9,Headache,Regular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,27,6,52:34.9,Mood Swings,Regular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,42,4,52:34.9,Cramps,Highly Irregular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,31,7,52:34.9,Cramps,Regular
+16,23,27.15,2,Moderate,6.8,Balanced,52:34.9,36,5,52:34.9,Bloating,Mildly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,26,3,52:34.9,Headache,Regular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,26,3,52:34.9,Headache,Regular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,49,7,52:34.9,Bloating,Highly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,37,7,52:34.9,Fatigue,Mildly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,35,4,52:34.9,Fatigue,Mildly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,26,7,52:34.9,Bloating,Regular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,35,5,52:34.9,Cramps,Mildly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,47,4,52:34.9,Mood Swings,Highly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,38,4,52:34.9,Mood Swings,Mildly Irregular
+17,41,23.92,5,High,7.8,High Sugar,52:34.9,38,7,52:34.9,Bloating,Mildly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,42,6,52:34.9,Fatigue,Highly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,40,5,52:34.9,Bloating,Highly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,25,7,52:34.9,Headache,Regular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,26,4,52:34.9,Mood Swings,Regular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,42,5,52:34.9,Headache,Highly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,31,4,52:34.9,Cramps,Regular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,35,5,52:34.9,Bloating,Mildly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,31,5,52:34.9,Fatigue,Regular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,41,3,52:34.9,Cramps,Highly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,44,4,52:34.9,Cramps,Highly Irregular
+18,20,26.92,1,High,6.1,Balanced,52:34.9,26,4,52:34.9,Mood Swings,Regular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,38,7,52:34.9,Cramps,Mildly Irregular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,33,7,52:34.9,Headache,Mildly Irregular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,46,4,52:34.9,Mood Swings,Highly Irregular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,44,5,52:34.9,Mood Swings,Highly Irregular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,42,3,52:34.9,Mood Swings,Highly Irregular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,28,4,52:34.9,Bloating,Regular
+19,21,21.57,1,Low,8.0,Balanced,52:34.9,37,7,52:34.9,Mood Swings,Mildly Irregular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,29,7,52:34.9,Bloating,Regular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,43,7,52:34.9,Bloating,Highly Irregular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,29,5,52:34.9,Bloating,Regular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,39,3,52:34.9,Cramps,Highly Irregular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,36,6,52:34.9,Bloating,Mildly Irregular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,47,3,52:34.9,Fatigue,Highly Irregular
+20,45,24.82,4,Low,7.5,Low Carb,52:34.9,34,7,52:34.9,Fatigue,Mildly Irregular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,30,7,52:34.9,Cramps,Regular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,50,6,52:34.9,Fatigue,Highly Irregular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,48,7,52:34.9,Cramps,Highly Irregular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,33,4,52:34.9,Bloating,Mildly Irregular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,32,7,52:34.9,Cramps,Regular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,41,6,52:34.9,Mood Swings,Highly Irregular
+21,19,23.6,5,Low,5.6,Balanced,52:34.9,31,3,52:34.9,Fatigue,Regular
+22,33,28.82,4,High,8.7,Vegetarian,52:34.9,37,5,52:34.9,Fatigue,Mildly Irregular
+22,33,28.82,4,High,8.7,Vegetarian,52:34.9,41,5,52:34.9,Headache,Highly Irregular
+22,33,28.82,4,High,8.7,Vegetarian,52:34.9,29,3,52:34.9,Cramps,Regular
+22,33,28.82,4,High,8.7,Vegetarian,52:34.9,42,4,52:34.9,Bloating,Highly Irregular
+22,33,28.82,4,High,8.7,Vegetarian,52:34.9,46,7,52:34.9,Headache,Highly Irregular
+22,33,28.82,4,High,8.7,Vegetarian,52:34.9,49,3,52:34.9,Headache,Highly Irregular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,49,4,52:34.9,Bloating,Highly Irregular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,48,6,52:34.9,Bloating,Highly Irregular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,29,3,52:34.9,Mood Swings,Regular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,37,3,52:34.9,Headache,Mildly Irregular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,29,7,52:34.9,Bloating,Regular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,31,7,52:34.9,Mood Swings,Regular
+23,44,24.97,1,Low,5.2,Balanced,52:34.9,31,4,52:34.9,Bloating,Regular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,42,4,52:34.9,Mood Swings,Highly Irregular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,45,4,52:34.9,Cramps,Highly Irregular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,29,4,52:34.9,Headache,Regular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,40,4,52:34.9,Mood Swings,Highly Irregular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,31,6,52:34.9,Fatigue,Regular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,40,6,52:34.9,Fatigue,Highly Irregular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,38,5,52:34.9,Fatigue,Mildly Irregular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,26,6,52:34.9,Bloating,Regular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,29,4,52:34.9,Mood Swings,Regular
+24,19,27.84,3,High,8.8,Vegetarian,52:34.9,33,7,52:34.9,Mood Swings,Mildly Irregular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,46,4,52:34.9,Headache,Highly Irregular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,38,4,52:34.9,Fatigue,Mildly Irregular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,45,7,52:34.9,Cramps,Highly Irregular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,43,7,52:34.9,Headache,Highly Irregular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,33,5,52:34.9,Fatigue,Mildly Irregular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,30,5,52:34.9,Mood Swings,Regular
+25,26,29.46,2,High,8.0,Vegetarian,52:34.9,33,4,52:34.9,Cramps,Mildly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,33,3,52:34.9,Mood Swings,Mildly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,39,5,52:34.9,Fatigue,Highly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,47,3,52:34.9,Bloating,Highly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,46,5,52:34.9,Bloating,Highly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,48,5,52:34.9,Headache,Highly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,45,6,52:34.9,Mood Swings,Highly Irregular
+26,28,22.81,2,High,7.3,Balanced,52:34.9,50,4,52:34.9,Cramps,Highly Irregular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,48,3,52:34.9,Bloating,Highly Irregular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,46,7,52:34.9,Cramps,Highly Irregular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,25,5,52:34.9,Headache,Regular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,26,4,52:34.9,Fatigue,Regular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,46,6,52:34.9,Bloating,Highly Irregular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,41,7,52:34.9,Mood Swings,Highly Irregular
+27,45,18.75,3,High,6.3,Vegetarian,52:34.9,38,4,52:34.9,Headache,Mildly Irregular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,44,4,52:34.9,Headache,Highly Irregular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,27,4,52:34.9,Fatigue,Regular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,31,5,52:34.9,Bloating,Regular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,32,6,52:34.9,Bloating,Regular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,46,5,52:34.9,Cramps,Highly Irregular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,45,6,52:34.9,Fatigue,Highly Irregular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,45,6,52:34.9,Mood Swings,Highly Irregular
+28,19,26.48,1,Low,6.9,Low Carb,52:34.9,41,3,52:34.9,Fatigue,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,32,6,52:34.9,Mood Swings,Regular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,32,3,52:34.9,Cramps,Regular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,44,6,52:34.9,Headache,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,50,3,52:34.9,Cramps,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,42,7,52:34.9,Fatigue,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,25,6,52:34.9,Fatigue,Regular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,44,4,52:34.9,Cramps,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,35,5,52:34.9,Headache,Mildly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,50,5,52:34.9,Cramps,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,43,5,52:34.9,Cramps,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,49,7,52:34.9,Bloating,Highly Irregular
+29,27,26.97,5,High,7.3,Low Carb,52:34.9,37,6,52:34.9,Cramps,Mildly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,30,4,52:34.9,Bloating,Regular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,42,3,52:34.9,Fatigue,Highly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,31,7,52:34.9,Bloating,Regular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,50,4,52:34.9,Bloating,Highly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,40,7,52:34.9,Mood Swings,Highly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,42,5,52:34.9,Cramps,Highly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,35,5,52:34.9,Fatigue,Mildly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,29,3,52:34.9,Fatigue,Regular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,33,3,52:34.9,Bloating,Mildly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,48,5,52:34.9,Headache,Highly Irregular
+30,38,21.29,2,High,5.2,Balanced,52:34.9,32,7,52:34.9,Mood Swings,Regular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,38,3,52:34.9,Bloating,Mildly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,40,7,52:34.9,Fatigue,Highly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,28,3,52:34.9,Fatigue,Regular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,27,5,52:34.9,Fatigue,Regular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,37,7,52:34.9,Bloating,Mildly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,35,7,52:34.9,Bloating,Mildly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,28,3,52:34.9,Cramps,Regular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,42,4,52:34.9,Mood Swings,Highly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,43,7,52:34.9,Headache,Highly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,46,3,52:34.9,Mood Swings,Highly Irregular
+31,37,21.17,1,High,6.2,Balanced,52:34.9,26,6,52:34.9,Headache,Regular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,26,6,52:34.9,Cramps,Regular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,50,4,52:34.9,Bloating,Highly Irregular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,31,5,52:34.9,Headache,Regular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,33,6,52:34.9,Fatigue,Mildly Irregular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,45,3,52:34.9,Bloating,Highly Irregular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,46,4,52:34.9,Cramps,Highly Irregular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,26,3,52:34.9,Cramps,Regular
+32,25,21.78,3,Moderate,5.3,Vegetarian,52:34.9,49,5,52:34.9,Headache,Highly Irregular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,28,4,52:34.9,Mood Swings,Regular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,38,3,52:34.9,Mood Swings,Mildly Irregular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,39,6,52:34.9,Fatigue,Highly Irregular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,41,4,52:34.9,Bloating,Highly Irregular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,35,3,52:34.9,Headache,Mildly Irregular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,29,7,52:34.9,Cramps,Regular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,41,5,52:34.9,Cramps,Highly Irregular
+33,44,26.71,2,High,8.5,Vegetarian,52:34.9,40,6,52:34.9,Mood Swings,Highly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,36,3,52:34.9,Headache,Mildly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,39,6,52:34.9,Fatigue,Highly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,25,4,52:34.9,Bloating,Regular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,32,3,52:34.9,Cramps,Regular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,40,4,52:34.9,Cramps,Highly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,38,4,52:34.9,Fatigue,Mildly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,40,6,52:34.9,Mood Swings,Highly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,36,6,52:34.9,Headache,Mildly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,49,5,52:34.9,Cramps,Highly Irregular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,25,4,52:34.9,Bloating,Regular
+34,32,23.77,2,Low,5.3,Vegetarian,52:34.9,48,7,52:34.9,Bloating,Highly Irregular
+35,29,20.49,5,Low,6.9,Vegetarian,52:34.9,49,6,52:34.9,Bloating,Highly Irregular
+35,29,20.49,5,Low,6.9,Vegetarian,52:34.9,42,3,52:34.9,Headache,Highly Irregular
+35,29,20.49,5,Low,6.9,Vegetarian,52:34.9,43,3,52:34.9,Headache,Highly Irregular
+35,29,20.49,5,Low,6.9,Vegetarian,52:34.9,28,5,52:34.9,Headache,Regular
+35,29,20.49,5,Low,6.9,Vegetarian,52:34.9,41,4,52:34.9,Cramps,Highly Irregular
+35,29,20.49,5,Low,6.9,Vegetarian,52:34.9,35,4,52:34.9,Headache,Mildly Irregular
+36,31,21.47,1,High,6.2,Vegetarian,52:34.9,43,4,52:34.9,Fatigue,Highly Irregular
+36,31,21.47,1,High,6.2,Vegetarian,52:34.9,31,7,52:34.9,Mood Swings,Regular
+36,31,21.47,1,High,6.2,Vegetarian,52:34.9,46,4,52:34.9,Headache,Highly Irregular
+36,31,21.47,1,High,6.2,Vegetarian,52:34.9,46,4,52:34.9,Headache,Highly Irregular
+36,31,21.47,1,High,6.2,Vegetarian,52:34.9,25,7,52:34.9,Fatigue,Regular
+36,31,21.47,1,High,6.2,Vegetarian,52:34.9,45,6,52:34.9,Cramps,Highly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,39,4,52:34.9,Mood Swings,Highly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,49,4,52:34.9,Fatigue,Highly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,30,5,52:34.9,Bloating,Regular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,34,4,52:34.9,Mood Swings,Mildly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,40,4,52:34.9,Headache,Highly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,33,6,52:34.9,Fatigue,Mildly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,26,6,52:34.9,Headache,Regular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,42,3,52:34.9,Headache,Highly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,34,7,52:34.9,Fatigue,Mildly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,39,6,52:34.9,Bloating,Highly Irregular
+37,44,23.41,4,Low,7.8,Balanced,52:34.9,39,3,52:34.9,Mood Swings,Highly Irregular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,31,6,52:34.9,Cramps,Regular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,42,5,52:34.9,Mood Swings,Highly Irregular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,31,4,52:34.9,Headache,Regular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,48,4,52:34.9,Cramps,Highly Irregular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,32,4,52:34.9,Fatigue,Regular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,29,6,52:34.9,Headache,Regular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,29,3,52:34.9,Cramps,Regular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,26,7,52:34.9,Mood Swings,Regular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,39,6,52:34.9,Mood Swings,Highly Irregular
+38,45,18.72,4,Low,5.6,Low Carb,52:34.9,48,7,52:34.9,Mood Swings,Highly Irregular
+39,23,18.59,3,Moderate,5.4,High Sugar,52:34.9,40,3,52:34.9,Headache,Highly Irregular
+39,23,18.59,3,Moderate,5.4,High Sugar,52:34.9,43,3,52:34.9,Headache,Highly Irregular
+39,23,18.59,3,Moderate,5.4,High Sugar,52:34.9,42,4,52:34.9,Bloating,Highly Irregular
+39,23,18.59,3,Moderate,5.4,High Sugar,52:34.9,42,4,52:34.9,Mood Swings,Highly Irregular
+39,23,18.59,3,Moderate,5.4,High Sugar,52:34.9,37,5,52:34.9,Bloating,Mildly Irregular
+39,23,18.59,3,Moderate,5.4,High Sugar,52:34.9,33,6,52:34.9,Bloating,Mildly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,45,3,52:34.9,Headache,Highly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,29,6,52:34.9,Bloating,Regular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,37,3,52:34.9,Bloating,Mildly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,45,6,52:34.9,Bloating,Highly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,35,4,52:34.9,Bloating,Mildly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,38,6,52:34.9,Cramps,Mildly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,43,6,52:34.9,Bloating,Highly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,34,7,52:34.9,Bloating,Mildly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,42,3,52:34.9,Fatigue,Highly Irregular
+40,18,27.02,2,High,8.8,Low Carb,52:34.9,34,5,52:34.9,Fatigue,Mildly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,49,4,52:34.9,Headache,Highly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,41,6,52:34.9,Cramps,Highly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,42,5,52:34.9,Cramps,Highly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,30,7,52:34.9,Fatigue,Regular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,35,4,52:34.9,Bloating,Mildly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,37,5,52:34.9,Bloating,Mildly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,26,6,52:34.9,Bloating,Regular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,40,3,52:34.9,Fatigue,Highly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,39,6,52:34.9,Mood Swings,Highly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,33,5,52:34.9,Cramps,Mildly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,38,6,52:34.9,Mood Swings,Mildly Irregular
+41,33,26.62,5,Low,5.4,Balanced,52:34.9,28,4,52:34.9,Cramps,Regular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,48,7,52:34.9,Mood Swings,Highly Irregular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,47,3,52:34.9,Fatigue,Highly Irregular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,32,7,52:34.9,Cramps,Regular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,27,4,52:34.9,Bloating,Regular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,25,7,52:34.9,Mood Swings,Regular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,26,6,52:34.9,Bloating,Regular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,49,4,52:34.9,Bloating,Highly Irregular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,26,3,52:34.9,Fatigue,Regular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,34,5,52:34.9,Fatigue,Mildly Irregular
+42,24,21.08,3,High,7.5,Balanced,52:34.9,42,6,52:34.9,Cramps,Highly Irregular
+43,28,26.91,4,Moderate,7.8,High Sugar,52:34.9,38,7,52:34.9,Mood Swings,Mildly Irregular
+43,28,26.91,4,Moderate,7.8,High Sugar,52:34.9,46,3,52:34.9,Headache,Highly Irregular
+43,28,26.91,4,Moderate,7.8,High Sugar,52:34.9,40,5,52:34.9,Fatigue,Highly Irregular
+43,28,26.91,4,Moderate,7.8,High Sugar,52:34.9,50,5,52:34.9,Fatigue,Highly Irregular
+43,28,26.91,4,Moderate,7.8,High Sugar,52:34.9,36,6,52:34.9,Mood Swings,Mildly Irregular
+43,28,26.91,4,Moderate,7.8,High Sugar,52:34.9,45,6,52:34.9,Fatigue,Highly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,50,3,52:34.9,Mood Swings,Highly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,42,6,52:34.9,Cramps,Highly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,33,7,52:34.9,Mood Swings,Mildly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,33,3,52:34.9,Headache,Mildly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,30,5,52:34.9,Cramps,Regular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,49,5,52:34.9,Cramps,Highly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,32,5,52:34.9,Mood Swings,Regular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,33,7,52:34.9,Headache,Mildly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,48,6,52:34.9,Headache,Highly Irregular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,28,7,52:34.9,Cramps,Regular
+44,26,21.85,1,Moderate,7.1,High Sugar,52:34.9,30,5,52:34.9,Fatigue,Regular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,30,3,52:34.9,Headache,Regular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,27,6,52:34.9,Bloating,Regular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,27,6,52:34.9,Mood Swings,Regular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,25,3,52:34.9,Headache,Regular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,43,6,52:34.9,Cramps,Highly Irregular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,32,4,52:34.9,Headache,Regular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,44,3,52:34.9,Fatigue,Highly Irregular
+45,21,23.7,4,Moderate,6.6,Vegetarian,52:34.9,28,5,52:34.9,Headache,Regular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,26,5,52:34.9,Cramps,Regular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,31,7,52:34.9,Bloating,Regular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,40,6,52:34.9,Mood Swings,Highly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,36,4,52:34.9,Bloating,Mildly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,48,6,52:34.9,Headache,Highly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,50,4,52:34.9,Bloating,Highly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,33,5,52:34.9,Fatigue,Mildly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,44,5,52:34.9,Headache,Highly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,50,6,52:34.9,Cramps,Highly Irregular
+46,25,23.71,4,Moderate,5.3,High Sugar,52:34.9,33,5,52:34.9,Headache,Mildly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,34,7,52:34.9,Headache,Mildly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,37,6,52:34.9,Mood Swings,Mildly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,43,5,52:34.9,Fatigue,Highly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,39,4,52:34.9,Mood Swings,Highly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,43,6,52:34.9,Headache,Highly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,38,6,52:34.9,Cramps,Mildly Irregular
+47,25,19.4,5,High,7.2,High Sugar,52:34.9,27,5,52:34.9,Cramps,Regular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,47,5,52:34.9,Bloating,Highly Irregular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,34,7,52:34.9,Bloating,Mildly Irregular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,30,7,52:34.9,Headache,Regular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,26,4,52:34.9,Fatigue,Regular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,40,6,52:34.9,Bloating,Highly Irregular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,36,4,52:34.9,Fatigue,Mildly Irregular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,50,4,52:34.9,Fatigue,Highly Irregular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,26,7,52:34.9,Cramps,Regular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,42,3,52:34.9,Bloating,Highly Irregular
+48,42,25.93,2,High,6.5,Low Carb,52:34.9,46,5,52:34.9,Bloating,Highly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,26,3,52:34.9,Headache,Regular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,30,7,52:34.9,Headache,Regular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,42,7,52:34.9,Cramps,Highly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,35,6,52:34.9,Headache,Mildly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,34,7,52:34.9,Bloating,Mildly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,25,4,52:34.9,Cramps,Regular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,43,6,52:34.9,Mood Swings,Highly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,34,3,52:34.9,Mood Swings,Mildly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,30,3,52:34.9,Fatigue,Regular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,43,7,52:34.9,Cramps,Highly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,42,3,52:34.9,Bloating,Highly Irregular
+49,35,24.64,3,Low,5.4,Vegetarian,52:34.9,50,3,52:34.9,Bloating,Highly Irregular
+50,38,28.53,1,Low,8.3,Low Carb,52:34.9,47,4,52:34.9,Fatigue,Highly Irregular
+50,38,28.53,1,Low,8.3,Low Carb,52:34.9,26,4,52:34.9,Bloating,Regular
+50,38,28.53,1,Low,8.3,Low Carb,52:34.9,35,5,52:34.9,Headache,Mildly Irregular
+50,38,28.53,1,Low,8.3,Low Carb,52:34.9,35,4,52:34.9,Headache,Mildly Irregular
+50,38,28.53,1,Low,8.3,Low Carb,52:34.9,45,3,52:34.9,Fatigue,Highly Irregular
+50,38,28.53,1,Low,8.3,Low Carb,52:34.9,34,3,52:34.9,Cramps,Mildly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,31,4,52:34.9,Headache,Regular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,36,5,52:34.9,Bloating,Mildly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,43,3,52:34.9,Fatigue,Highly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,48,6,52:34.9,Headache,Highly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,47,3,52:34.9,Headache,Highly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,28,5,52:34.9,Bloating,Regular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,32,6,52:34.9,Bloating,Regular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,41,7,52:34.9,Bloating,Highly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,40,5,52:34.9,Headache,Highly Irregular
+51,35,21.11,4,High,7.0,High Sugar,52:34.9,37,3,52:34.9,Bloating,Mildly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,29,6,52:34.9,Bloating,Regular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,30,5,52:34.9,Fatigue,Regular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,35,4,52:34.9,Fatigue,Mildly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,48,5,52:34.9,Bloating,Highly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,38,3,52:34.9,Bloating,Mildly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,49,7,52:34.9,Cramps,Highly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,42,3,52:34.9,Bloating,Highly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,41,3,52:34.9,Bloating,Highly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,37,7,52:34.9,Mood Swings,Mildly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,48,5,52:34.9,Bloating,Highly Irregular
+52,26,29.35,5,High,7.5,Low Carb,52:34.9,46,7,52:34.9,Headache,Highly Irregular
+53,43,22.23,1,Moderate,6.3,High Sugar,52:34.9,43,6,52:34.9,Headache,Highly Irregular
+53,43,22.23,1,Moderate,6.3,High Sugar,52:34.9,27,5,52:34.9,Bloating,Regular
+53,43,22.23,1,Moderate,6.3,High Sugar,52:34.9,44,6,52:34.9,Fatigue,Highly Irregular
+53,43,22.23,1,Moderate,6.3,High Sugar,52:34.9,36,5,52:34.9,Bloating,Mildly Irregular
+53,43,22.23,1,Moderate,6.3,High Sugar,52:34.9,38,5,52:34.9,Cramps,Mildly Irregular
+53,43,22.23,1,Moderate,6.3,High Sugar,52:34.9,45,6,52:34.9,Cramps,Highly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,36,7,52:34.9,Mood Swings,Mildly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,45,5,52:34.9,Fatigue,Highly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,32,6,52:34.9,Headache,Regular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,34,3,52:34.9,Bloating,Mildly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,28,3,52:34.9,Cramps,Regular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,48,4,52:34.9,Cramps,Highly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,50,3,52:34.9,Headache,Highly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,40,4,52:34.9,Headache,Highly Irregular
+54,26,25.25,1,High,7.4,Balanced,52:34.9,46,4,52:34.9,Fatigue,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,31,5,52:34.9,Mood Swings,Regular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,49,3,52:34.9,Headache,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,50,7,52:34.9,Cramps,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,39,7,52:34.9,Mood Swings,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,48,6,52:34.9,Cramps,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,25,4,52:34.9,Bloating,Regular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,48,4,52:34.9,Bloating,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,26,6,52:34.9,Bloating,Regular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,38,3,52:34.9,Bloating,Mildly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,31,6,52:34.9,Mood Swings,Regular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,41,4,52:34.9,Headache,Highly Irregular
+55,31,27.99,4,Moderate,7.2,Balanced,52:34.9,33,7,52:34.9,Mood Swings,Mildly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,40,7,52:34.9,Mood Swings,Highly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,33,7,52:34.9,Bloating,Mildly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,32,3,52:34.9,Bloating,Regular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,32,7,52:34.9,Cramps,Regular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,26,4,52:34.9,Cramps,Regular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,34,4,52:34.9,Bloating,Mildly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,25,6,52:34.9,Fatigue,Regular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,49,4,52:34.9,Mood Swings,Highly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,29,6,52:34.9,Fatigue,Regular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,49,5,52:34.9,Bloating,Highly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,46,5,52:34.9,Fatigue,Highly Irregular
+56,31,18.83,4,Low,7.6,Vegetarian,52:34.9,45,7,52:34.9,Cramps,Highly Irregular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,33,5,52:34.9,Bloating,Mildly Irregular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,32,5,52:34.9,Fatigue,Regular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,45,7,52:34.9,Mood Swings,Highly Irregular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,40,5,52:34.9,Headache,Highly Irregular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,30,7,52:34.9,Mood Swings,Regular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,41,5,52:34.9,Fatigue,Highly Irregular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,35,5,52:34.9,Fatigue,Mildly Irregular
+57,39,27.5,4,High,6.1,Balanced,52:34.9,47,5,52:34.9,Headache,Highly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,36,4,52:34.9,Fatigue,Mildly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,47,5,52:34.9,Mood Swings,Highly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,48,5,52:34.9,Bloating,Highly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,31,7,52:34.9,Fatigue,Regular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,49,4,52:34.9,Mood Swings,Highly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,45,7,52:34.9,Headache,Highly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,42,7,52:34.9,Headache,Highly Irregular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,27,7,52:34.9,Bloating,Regular
+58,39,26.58,3,Low,8.0,High Sugar,52:34.9,39,6,52:34.9,Fatigue,Highly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,35,5,52:34.9,Cramps,Mildly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,34,5,52:34.9,Cramps,Mildly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,34,7,52:34.9,Headache,Mildly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,42,6,52:34.9,Headache,Highly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,35,3,52:34.9,Fatigue,Mildly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,40,3,52:34.9,Headache,Highly Irregular
+59,30,21.02,1,Moderate,8.8,High Sugar,52:34.9,49,5,52:34.9,Mood Swings,Highly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,38,4,52:34.9,Headache,Mildly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,48,5,52:34.9,Fatigue,Highly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,36,5,52:34.9,Cramps,Mildly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,25,5,52:34.9,Mood Swings,Regular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,33,3,52:34.9,Bloating,Mildly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,30,4,52:34.9,Mood Swings,Regular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,31,4,52:34.9,Cramps,Regular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,44,6,52:34.9,Fatigue,Highly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,33,4,52:34.9,Cramps,Mildly Irregular
+60,39,24.38,5,Moderate,7.5,High Sugar,52:34.9,42,5,52:34.9,Fatigue,Highly Irregular
+61,33,23.15,1,Low,5.6,Vegetarian,52:34.9,25,3,52:34.9,Headache,Regular
+61,33,23.15,1,Low,5.6,Vegetarian,52:34.9,32,7,52:34.9,Cramps,Regular
+61,33,23.15,1,Low,5.6,Vegetarian,52:34.9,29,6,52:34.9,Cramps,Regular
+61,33,23.15,1,Low,5.6,Vegetarian,52:34.9,30,4,52:34.9,Fatigue,Regular
+61,33,23.15,1,Low,5.6,Vegetarian,52:34.9,43,7,52:34.9,Bloating,Highly Irregular
+61,33,23.15,1,Low,5.6,Vegetarian,52:34.9,49,5,52:34.9,Cramps,Highly Irregular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,36,6,52:34.9,Mood Swings,Mildly Irregular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,46,5,52:34.9,Bloating,Highly Irregular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,25,4,52:34.9,Cramps,Regular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,28,4,52:34.9,Cramps,Regular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,37,5,52:34.9,Cramps,Mildly Irregular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,35,7,52:34.9,Mood Swings,Mildly Irregular
+62,40,20.16,4,High,5.2,Low Carb,52:34.9,37,4,52:34.9,Fatigue,Mildly Irregular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,49,4,52:34.9,Headache,Highly Irregular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,29,7,52:34.9,Cramps,Regular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,25,7,52:34.9,Cramps,Regular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,46,4,52:34.9,Cramps,Highly Irregular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,46,7,52:34.9,Fatigue,Highly Irregular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,47,6,52:34.9,Fatigue,Highly Irregular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,29,5,52:34.9,Bloating,Regular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,27,4,52:34.9,Headache,Regular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,31,5,52:34.9,Headache,Regular
+63,21,23.94,3,Moderate,7.7,Balanced,52:34.9,48,4,52:34.9,Cramps,Highly Irregular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,28,3,52:34.9,Mood Swings,Regular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,42,4,52:34.9,Headache,Highly Irregular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,39,7,52:34.9,Bloating,Highly Irregular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,49,7,52:34.9,Headache,Highly Irregular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,40,5,52:34.9,Cramps,Highly Irregular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,42,3,52:34.9,Mood Swings,Highly Irregular
+64,22,24.1,2,High,7.2,Low Carb,52:34.9,25,5,52:34.9,Fatigue,Regular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,39,7,52:34.9,Bloating,Highly Irregular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,25,5,52:34.9,Bloating,Regular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,31,6,52:34.9,Bloating,Regular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,36,5,52:34.9,Fatigue,Mildly Irregular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,39,4,52:34.9,Fatigue,Highly Irregular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,33,7,52:34.9,Bloating,Mildly Irregular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,37,4,52:34.9,Cramps,Mildly Irregular
+65,41,29.09,4,Moderate,5.9,Vegetarian,52:34.9,27,6,52:34.9,Headache,Regular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,40,7,52:34.9,Fatigue,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,35,7,52:34.9,Fatigue,Mildly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,42,7,52:34.9,Cramps,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,25,3,52:34.9,Headache,Regular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,32,7,52:34.9,Cramps,Regular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,49,4,52:34.9,Mood Swings,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,42,3,52:34.9,Mood Swings,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,44,7,52:34.9,Mood Swings,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,45,3,52:34.9,Bloating,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,40,3,52:34.9,Fatigue,Highly Irregular
+66,20,28.42,2,Moderate,5.4,Vegetarian,52:34.9,32,7,52:34.9,Cramps,Regular
+67,25,20.02,2,Moderate,8.7,Balanced,52:34.9,44,5,52:34.9,Mood Swings,Highly Irregular
+67,25,20.02,2,Moderate,8.7,Balanced,52:34.9,36,4,52:34.9,Bloating,Mildly Irregular
+67,25,20.02,2,Moderate,8.7,Balanced,52:34.9,28,7,52:34.9,Mood Swings,Regular
+67,25,20.02,2,Moderate,8.7,Balanced,52:34.9,41,5,52:34.9,Cramps,Highly Irregular
+67,25,20.02,2,Moderate,8.7,Balanced,52:34.9,33,7,52:34.9,Fatigue,Mildly Irregular
+67,25,20.02,2,Moderate,8.7,Balanced,52:34.9,26,4,52:34.9,Headache,Regular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,36,5,52:34.9,Bloating,Mildly Irregular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,34,7,52:34.9,Bloating,Mildly Irregular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,27,7,52:34.9,Bloating,Regular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,30,7,52:34.9,Fatigue,Regular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,25,5,52:34.9,Fatigue,Regular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,32,3,52:34.9,Headache,Regular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,41,3,52:34.9,Headache,Highly Irregular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,30,7,52:34.9,Fatigue,Regular
+68,44,20.0,4,High,8.9,Balanced,52:34.9,45,3,52:34.9,Bloating,Highly Irregular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,38,3,52:34.9,Bloating,Mildly Irregular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,39,3,52:34.9,Fatigue,Highly Irregular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,36,6,52:34.9,Mood Swings,Mildly Irregular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,39,6,52:34.9,Cramps,Highly Irregular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,47,5,52:34.9,Headache,Highly Irregular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,30,5,52:34.9,Fatigue,Regular
+69,31,21.93,1,Low,8.8,Balanced,52:34.9,37,3,52:34.9,Headache,Mildly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,49,6,52:34.9,Headache,Highly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,35,5,52:34.9,Headache,Mildly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,41,5,52:34.9,Mood Swings,Highly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,39,5,52:34.9,Fatigue,Highly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,25,3,52:34.9,Mood Swings,Regular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,45,3,52:34.9,Headache,Highly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,29,5,52:34.9,Bloating,Regular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,28,4,52:34.9,Fatigue,Regular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,39,6,52:34.9,Fatigue,Highly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,40,6,52:34.9,Headache,Highly Irregular
+70,34,28.77,4,Moderate,8.2,Vegetarian,52:34.9,40,6,52:34.9,Bloating,Highly Irregular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,48,5,52:34.9,Fatigue,Highly Irregular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,35,3,52:34.9,Mood Swings,Mildly Irregular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,27,7,52:34.9,Cramps,Regular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,42,5,52:34.9,Mood Swings,Highly Irregular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,50,5,52:34.9,Fatigue,Highly Irregular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,45,4,52:34.9,Bloating,Highly Irregular
+71,34,23.23,5,High,6.2,Vegetarian,52:34.9,47,3,52:34.9,Headache,Highly Irregular
+72,38,23.97,3,High,5.4,Balanced,52:34.9,34,5,52:34.9,Mood Swings,Mildly Irregular
+72,38,23.97,3,High,5.4,Balanced,52:34.9,37,3,52:34.9,Mood Swings,Mildly Irregular
+72,38,23.97,3,High,5.4,Balanced,52:34.9,40,4,52:34.9,Bloating,Highly Irregular
+72,38,23.97,3,High,5.4,Balanced,52:34.9,35,6,52:34.9,Cramps,Mildly Irregular
+72,38,23.97,3,High,5.4,Balanced,52:34.9,50,6,52:34.9,Mood Swings,Highly Irregular
+72,38,23.97,3,High,5.4,Balanced,52:34.9,26,7,52:34.9,Cramps,Regular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,27,4,52:34.9,Headache,Regular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,35,5,52:34.9,Cramps,Mildly Irregular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,40,5,52:34.9,Mood Swings,Highly Irregular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,32,5,52:34.9,Mood Swings,Regular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,42,3,52:34.9,Headache,Highly Irregular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,27,6,52:34.9,Cramps,Regular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,31,5,52:34.9,Headache,Regular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,31,6,52:34.9,Cramps,Regular
+73,45,27.1,1,Moderate,8.7,Vegetarian,52:34.9,34,6,52:34.9,Cramps,Mildly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,50,6,52:34.9,Bloating,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,45,6,52:34.9,Headache,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,27,3,52:34.9,Fatigue,Regular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,32,4,52:34.9,Mood Swings,Regular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,26,7,52:34.9,Mood Swings,Regular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,50,5,52:34.9,Headache,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,34,4,52:34.9,Fatigue,Mildly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,42,7,52:34.9,Fatigue,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,50,4,52:34.9,Mood Swings,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,43,7,52:34.9,Headache,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,48,7,52:34.9,Mood Swings,Highly Irregular
+74,34,25.42,4,High,8.8,Vegetarian,52:34.9,34,5,52:34.9,Bloating,Mildly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,45,7,52:34.9,Cramps,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,45,7,52:34.9,Cramps,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,38,7,52:34.9,Headache,Mildly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,39,3,52:34.9,Mood Swings,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,47,5,52:34.9,Cramps,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,47,7,52:34.9,Fatigue,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,38,5,52:34.9,Bloating,Mildly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,32,7,52:34.9,Mood Swings,Regular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,43,4,52:34.9,Cramps,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,44,6,52:34.9,Headache,Highly Irregular
+75,27,21.79,4,High,5.6,Balanced,52:34.9,44,7,52:34.9,Bloating,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,49,6,52:34.9,Headache,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,48,6,52:34.9,Cramps,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,28,4,52:34.9,Cramps,Regular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,43,7,52:34.9,Mood Swings,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,34,6,52:34.9,Cramps,Mildly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,48,5,52:34.9,Bloating,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,47,6,52:34.9,Cramps,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,47,6,52:34.9,Bloating,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,41,7,52:34.9,Bloating,Highly Irregular
+76,40,27.42,1,Moderate,7.8,Balanced,52:34.9,32,7,52:34.9,Mood Swings,Regular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,40,3,52:34.9,Mood Swings,Highly Irregular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,50,6,52:34.9,Headache,Highly Irregular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,26,3,52:34.9,Fatigue,Regular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,31,6,52:34.9,Headache,Regular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,44,7,52:34.9,Bloating,Highly Irregular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,39,3,52:34.9,Headache,Highly Irregular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,32,3,52:34.9,Fatigue,Regular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,39,5,52:34.9,Cramps,Highly Irregular
+77,28,22.67,4,Low,8.8,Balanced,52:34.9,43,7,52:34.9,Bloating,Highly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,48,3,52:34.9,Fatigue,Highly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,44,7,52:34.9,Bloating,Highly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,35,5,52:34.9,Fatigue,Mildly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,26,4,52:34.9,Mood Swings,Regular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,48,4,52:34.9,Fatigue,Highly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,31,5,52:34.9,Fatigue,Regular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,34,4,52:34.9,Cramps,Mildly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,26,6,52:34.9,Headache,Regular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,40,5,52:34.9,Mood Swings,Highly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,46,5,52:34.9,Cramps,Highly Irregular
+78,37,29.26,3,Low,7.5,Balanced,52:34.9,50,3,52:34.9,Bloating,Highly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,40,3,52:34.9,Headache,Highly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,34,5,52:34.9,Cramps,Mildly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,38,7,52:34.9,Cramps,Mildly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,32,5,52:34.9,Headache,Regular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,50,4,52:34.9,Cramps,Highly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,32,6,52:34.9,Mood Swings,Regular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,30,6,52:34.9,Headache,Regular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,47,3,52:34.9,Mood Swings,Highly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,36,7,52:34.9,Mood Swings,Mildly Irregular
+79,22,20.27,1,High,9.0,High Sugar,52:34.9,27,6,52:34.9,Bloating,Regular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,37,7,52:34.9,Fatigue,Mildly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,48,6,52:34.9,Fatigue,Highly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,44,3,52:34.9,Cramps,Highly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,50,7,52:34.9,Mood Swings,Highly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,44,6,52:34.9,Bloating,Highly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,28,4,52:34.9,Headache,Regular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,50,4,52:34.9,Bloating,Highly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,25,3,52:34.9,Bloating,Regular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,39,3,52:34.9,Cramps,Highly Irregular
+80,35,26.52,3,High,8.4,Vegetarian,52:34.9,29,3,52:34.9,Cramps,Regular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,45,6,52:34.9,Mood Swings,Highly Irregular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,48,5,52:34.9,Fatigue,Highly Irregular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,27,3,52:34.9,Mood Swings,Regular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,42,6,52:34.9,Bloating,Highly Irregular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,29,5,52:34.9,Cramps,Regular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,45,4,52:34.9,Cramps,Highly Irregular
+81,36,26.25,5,Moderate,6.5,Low Carb,52:34.9,47,7,52:34.9,Cramps,Highly Irregular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,28,7,52:34.9,Headache,Regular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,31,7,52:34.9,Bloating,Regular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,50,7,52:34.9,Headache,Highly Irregular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,43,4,52:34.9,Mood Swings,Highly Irregular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,32,3,52:34.9,Cramps,Regular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,43,3,52:34.9,Fatigue,Highly Irregular
+82,42,23.81,2,High,7.3,Low Carb,52:34.9,42,4,52:34.9,Mood Swings,Highly Irregular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,38,6,52:34.9,Fatigue,Mildly Irregular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,30,5,52:34.9,Bloating,Regular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,33,5,52:34.9,Bloating,Mildly Irregular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,31,3,52:34.9,Cramps,Regular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,31,5,52:34.9,Bloating,Regular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,42,6,52:34.9,Mood Swings,Highly Irregular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,36,3,52:34.9,Bloating,Mildly Irregular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,36,3,52:34.9,Fatigue,Mildly Irregular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,30,7,52:34.9,Mood Swings,Regular
+83,25,24.51,1,Low,8.0,Vegetarian,52:34.9,29,6,52:34.9,Mood Swings,Regular
+84,40,20.99,2,Low,8.2,Vegetarian,52:34.9,47,3,52:34.9,Cramps,Highly Irregular
+84,40,20.99,2,Low,8.2,Vegetarian,52:34.9,28,5,52:34.9,Bloating,Regular
+84,40,20.99,2,Low,8.2,Vegetarian,52:34.9,44,6,52:34.9,Cramps,Highly Irregular
+84,40,20.99,2,Low,8.2,Vegetarian,52:34.9,43,3,52:34.9,Fatigue,Highly Irregular
+84,40,20.99,2,Low,8.2,Vegetarian,52:34.9,42,6,52:34.9,Headache,Highly Irregular
+84,40,20.99,2,Low,8.2,Vegetarian,52:34.9,39,4,52:34.9,Bloating,Highly Irregular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,33,7,52:34.9,Bloating,Mildly Irregular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,33,5,52:34.9,Headache,Mildly Irregular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,29,6,52:34.9,Fatigue,Regular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,50,6,52:34.9,Fatigue,Highly Irregular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,32,3,52:34.9,Bloating,Regular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,35,7,52:34.9,Mood Swings,Mildly Irregular
+85,45,24.23,3,Low,8.3,High Sugar,52:34.9,37,4,52:34.9,Bloating,Mildly Irregular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,28,3,52:34.9,Headache,Regular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,45,6,52:34.9,Bloating,Highly Irregular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,38,6,52:34.9,Cramps,Mildly Irregular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,43,6,52:34.9,Cramps,Highly Irregular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,45,6,52:34.9,Headache,Highly Irregular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,31,5,52:34.9,Bloating,Regular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,49,5,52:34.9,Headache,Highly Irregular
+86,36,19.97,2,High,8.0,Balanced,52:34.9,42,6,52:34.9,Cramps,Highly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,50,7,52:34.9,Headache,Highly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,27,5,52:34.9,Cramps,Regular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,33,3,52:34.9,Cramps,Mildly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,40,7,52:34.9,Bloating,Highly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,36,7,52:34.9,Cramps,Mildly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,31,5,52:34.9,Fatigue,Regular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,36,6,52:34.9,Fatigue,Mildly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,25,7,52:34.9,Cramps,Regular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,33,5,52:34.9,Headache,Mildly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,42,6,52:34.9,Bloating,Highly Irregular
+87,44,22.52,5,High,8.5,Vegetarian,52:34.9,32,5,52:34.9,Cramps,Regular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,34,7,52:34.9,Bloating,Mildly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,46,3,52:34.9,Fatigue,Highly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,26,7,52:34.9,Cramps,Regular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,48,5,52:34.9,Fatigue,Highly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,35,6,52:34.9,Cramps,Mildly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,36,6,52:34.9,Fatigue,Mildly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,47,7,52:34.9,Mood Swings,Highly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,26,5,52:34.9,Headache,Regular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,29,6,52:34.9,Bloating,Regular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,41,6,52:34.9,Headache,Highly Irregular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,25,7,52:34.9,Fatigue,Regular
+88,18,18.97,5,High,5.3,Vegetarian,52:34.9,34,7,52:34.9,Bloating,Mildly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,34,7,52:34.9,Headache,Mildly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,27,5,52:34.9,Cramps,Regular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,36,7,52:34.9,Cramps,Mildly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,45,6,52:34.9,Cramps,Highly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,38,5,52:34.9,Headache,Mildly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,31,5,52:34.9,Mood Swings,Regular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,36,5,52:34.9,Mood Swings,Mildly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,46,4,52:34.9,Headache,Highly Irregular
+89,20,28.86,5,Moderate,5.1,Vegetarian,52:34.9,32,3,52:34.9,Bloating,Regular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,38,6,52:34.9,Headache,Mildly Irregular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,42,6,52:34.9,Bloating,Highly Irregular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,28,3,52:34.9,Headache,Regular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,28,7,52:34.9,Fatigue,Regular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,25,6,52:34.9,Fatigue,Regular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,33,5,52:34.9,Headache,Mildly Irregular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,43,5,52:34.9,Bloating,Highly Irregular
+90,30,26.66,1,High,6.9,High Sugar,52:34.9,34,4,52:34.9,Mood Swings,Mildly Irregular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,46,7,52:34.9,Bloating,Highly Irregular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,30,3,52:34.9,Bloating,Regular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,34,6,52:34.9,Headache,Mildly Irregular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,48,6,52:34.9,Headache,Highly Irregular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,34,3,52:34.9,Bloating,Mildly Irregular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,31,6,52:34.9,Fatigue,Regular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,48,5,52:34.9,Mood Swings,Highly Irregular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,26,6,52:34.9,Cramps,Regular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,30,5,52:34.9,Fatigue,Regular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,29,6,52:34.9,Bloating,Regular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,25,5,52:34.9,Bloating,Regular
+91,32,25.45,3,Low,6.5,High Sugar,52:34.9,32,4,52:34.9,Mood Swings,Regular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,48,5,52:34.9,Mood Swings,Highly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,29,5,52:34.9,Mood Swings,Regular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,39,6,52:34.9,Headache,Highly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,31,3,52:34.9,Bloating,Regular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,27,4,52:34.9,Headache,Regular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,33,4,52:34.9,Bloating,Mildly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,29,3,52:34.9,Cramps,Regular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,45,6,52:34.9,Headache,Highly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,43,6,52:34.9,Fatigue,Highly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,50,3,52:34.9,Cramps,Highly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,38,4,52:34.9,Mood Swings,Mildly Irregular
+92,29,24.11,2,Moderate,8.4,Vegetarian,52:34.9,40,4,52:34.9,Bloating,Highly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,33,4,52:34.9,Headache,Mildly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,29,5,52:34.9,Mood Swings,Regular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,33,6,52:34.9,Cramps,Mildly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,35,4,52:34.9,Fatigue,Mildly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,36,4,52:34.9,Cramps,Mildly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,27,3,52:34.9,Fatigue,Regular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,35,3,52:34.9,Bloating,Mildly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,49,5,52:34.9,Mood Swings,Highly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,35,3,52:34.9,Mood Swings,Mildly Irregular
+93,21,24.1,5,Low,8.6,Low Carb,52:34.9,46,5,52:34.9,Bloating,Highly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,37,4,52:34.9,Headache,Mildly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,40,6,52:34.9,Cramps,Highly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,38,7,52:34.9,Cramps,Mildly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,37,4,52:34.9,Cramps,Mildly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,35,7,52:34.9,Headache,Mildly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,38,4,52:34.9,Cramps,Mildly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,28,4,52:34.9,Headache,Regular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,31,5,52:34.9,Fatigue,Regular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,43,4,52:34.9,Fatigue,Highly Irregular
+94,20,21.13,4,Moderate,6.9,Low Carb,52:34.9,38,4,52:34.9,Cramps,Mildly Irregular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,48,5,52:34.9,Headache,Highly Irregular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,26,3,52:34.9,Fatigue,Regular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,32,5,52:34.9,Fatigue,Regular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,46,6,52:34.9,Cramps,Highly Irregular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,33,4,52:34.9,Fatigue,Mildly Irregular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,42,7,52:34.9,Fatigue,Highly Irregular
+95,27,28.29,5,Low,5.6,Balanced,52:34.9,44,5,52:34.9,Bloating,Highly Irregular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,39,7,52:34.9,Fatigue,Highly Irregular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,41,3,52:34.9,Mood Swings,Highly Irregular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,38,6,52:34.9,Mood Swings,Mildly Irregular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,50,5,52:34.9,Fatigue,Highly Irregular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,29,3,52:34.9,Fatigue,Regular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,27,3,52:34.9,Fatigue,Regular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,32,7,52:34.9,Headache,Regular
+96,44,19.78,3,Low,6.3,Balanced,52:34.9,47,3,52:34.9,Bloating,Highly Irregular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,26,7,52:34.9,Fatigue,Regular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,28,6,52:34.9,Headache,Regular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,32,6,52:34.9,Fatigue,Regular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,34,4,52:34.9,Bloating,Mildly Irregular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,49,4,52:34.9,Cramps,Highly Irregular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,32,6,52:34.9,Bloating,Regular
+97,37,18.55,5,High,7.6,Vegetarian,52:34.9,44,4,52:34.9,Mood Swings,Highly Irregular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,47,7,52:34.9,Fatigue,Highly Irregular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,26,5,52:34.9,Bloating,Regular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,48,5,52:34.9,Bloating,Highly Irregular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,31,3,52:34.9,Fatigue,Regular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,34,5,52:34.9,Headache,Mildly Irregular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,29,7,52:34.9,Headache,Regular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,50,3,52:34.9,Fatigue,Highly Irregular
+98,19,21.71,4,Moderate,5.7,Low Carb,52:34.9,49,7,52:34.9,Headache,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,40,6,52:34.9,Headache,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,45,7,52:34.9,Cramps,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,31,4,52:34.9,Mood Swings,Regular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,28,4,52:34.9,Fatigue,Regular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,43,4,52:34.9,Bloating,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,25,5,52:34.9,Fatigue,Regular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,41,4,52:34.9,Cramps,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,45,4,52:34.9,Mood Swings,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,43,4,52:34.9,Bloating,Highly Irregular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,26,5,52:34.9,Fatigue,Regular
+99,39,28.82,4,Moderate,6.4,Low Carb,52:34.9,50,7,52:34.9,Mood Swings,Highly Irregular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,29,3,52:34.9,Mood Swings,Regular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,35,4,52:34.9,Headache,Mildly Irregular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,35,5,52:34.9,Mood Swings,Mildly Irregular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,46,3,52:34.9,Bloating,Highly Irregular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,49,5,52:34.9,Fatigue,Highly Irregular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,42,4,52:34.9,Headache,Highly Irregular
+100,22,21.41,5,Moderate,8.1,Low Carb,52:34.9,40,6,52:34.9,Cramps,Highly Irregular

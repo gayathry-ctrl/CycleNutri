@@ -1,0 +1,299 @@
+food_name,diet_type,meal_type,cuisine,phase,helps_irregularity,helps_symptoms,nutrition_focus,description
+Poha with peanuts and curry leaves,Vegetarian,Breakfast,Indian,all,yes,fatigue,iron,Light and easy to digest with iron from peanuts
+Masala omelette with whole wheat toast,Non-Vegetarian,Breakfast,Indian,all,no,fatigue|headache,protein|iron,High protein breakfast for sustained energy
+Idli with sambar and coconut chutney,Vegetarian,Breakfast,Indian,all,yes,bloating,probiotics,Fermented food aids digestion
+Moong dal chilla with mint chutney,Vegetarian,Breakfast,Indian,menstrual,yes,fatigue|cramps,protein|magnesium,High protein and magnesium for cramps
+Ragi porridge with dates and almonds,Vegetarian,Breakfast,Indian,menstrual,yes,fatigue|anxiety,calcium|iron,Rich in calcium and iron
+Upma with vegetables and peanuts,Vegetarian,Breakfast,Indian,all,no,fatigue,fiber,Light and nutritious breakfast
+Dosa with potato masala,Vegetarian,Breakfast,Indian,all,yes,bloating,probiotics,Fermented with good carbs
+Besan cheela with vegetables,Vegetarian,Breakfast,Indian,all,no,fatigue,protein,High protein from chickpea flour
+Methi thepla with curd,Vegetarian,Breakfast,Indian,luteal,yes,cramps|bloating,iron|fiber,Fenugreek helps with hormones
+Paratha with paneer stuffing,Vegetarian,Breakfast,Indian,all,no,fatigue,protein|calcium,Rich in calcium and protein
+Sabudana khichdi with peanuts,Vegetarian,Breakfast,Indian,menstrual,no,fatigue,energy,Quick energy boost
+Vermicelli upma with vegetables,Vegetarian,Breakfast,Indian,all,no,fatigue,carbs,Light and easy to digest
+Rava idli with coconut chutney,Vegetarian,Breakfast,Indian,all,yes,bloating,fiber,Easy on stomach
+Aloo paratha with curd and pickle,Vegetarian,Breakfast,Indian,all,no,fatigue,carbs,Comfort food with energy
+Egg bhurji with whole wheat toast,Non-Vegetarian,Breakfast,Indian,menstrual,no,fatigue|headache,protein|iron,High protein and iron
+Chicken keema paratha,Non-Vegetarian,Breakfast,Indian,menstrual,no,fatigue,protein|iron,Protein-rich breakfast
+Fish curry with appam,Non-Vegetarian,Breakfast,Indian,luteal,yes,anxiety|depression,omega3,Omega-3 for mood support
+Masala dosa with sambar,Vegetarian,Breakfast,Indian,all,yes,bloating,probiotics,Fermented with spices
+Pongal with ghee and pepper,Vegetarian,Breakfast,Indian,all,no,fatigue,protein,Comfort food with protein
+Bread pakora with green chutney,Vegetarian,Breakfast,Indian,all,no,fatigue,carbs,Quick comfort breakfast
+Poori with aloo sabzi,Vegetarian,Breakfast,Indian,all,no,fatigue,carbs,Traditional hearty breakfast
+Palak paneer paratha,Vegetarian,Breakfast,Indian,menstrual,yes,fatigue|cramps,iron|calcium,Iron and calcium rich
+Oats chilla with vegetables,Vegetarian,Breakfast,Indian,all,yes,bloating,fiber,High fiber breakfast
+Rava uttapam with vegetables,Vegetarian,Breakfast,Indian,all,no,fatigue,carbs|fiber,Light and nutritious
+Batata vada with chutney,Vegetarian,Breakfast,Indian,all,no,fatigue,carbs,Comfort breakfast
+Oatmeal with berries and flaxseeds,Vegan,Breakfast,International,luteal,yes,cramps|anxiety,fiber|omega3,Hormone balancing omega-3
+Greek yogurt with nuts and honey,Vegetarian,Breakfast,International,all,no,anxiety|fatigue,protein|calcium,Probiotics for gut health
+Avocado toast with poached eggs,Non-Vegetarian,Breakfast,International,luteal,yes,anxiety|mood_swings,healthy_fats|protein,Healthy fats for hormones
+Smoothie bowl with granola and fruits,Vegan,Breakfast,International,all,yes,fatigue|headache,vitamins,Antioxidant-rich
+Quinoa porridge with almond milk,Vegan,Breakfast,International,all,yes,fatigue,protein,Complete protein breakfast
+Chia seed pudding with coconut milk,Vegan,Breakfast,International,luteal,yes,cramps|anxiety,omega3|calcium,Anti-inflammatory omega-3
+Whole grain toast with peanut butter,Vegetarian,Breakfast,International,all,no,fatigue,protein|energy,Sustained energy release
+Banana pancakes with maple syrup,Vegetarian,Breakfast,International,menstrual,no,cramps|fatigue,magnesium|energy,Magnesium for cramps
+Scrambled tofu with vegetables,Vegan,Breakfast,International,all,no,fatigue,protein,High plant protein
+Protein smoothie with spinach,Vegetarian,Breakfast,International,menstrual,yes,fatigue,iron|protein,Iron-rich smoothie
+Acai bowl with granola,Vegan,Breakfast,International,all,yes,fatigue,antioxidants,High antioxidants
+French toast with berries,Vegetarian,Breakfast,International,all,no,fatigue,energy,Comfort breakfast
+Granola with almond milk,Vegan,Breakfast,International,all,no,fatigue,fiber,High fiber start
+Muesli with fresh fruits,Vegetarian,Breakfast,International,all,yes,bloating,fiber,Soaked grains aid digestion
+Bagel with cream cheese and smoked salmon,Non-Vegetarian,Breakfast,International,luteal,yes,anxiety|depression,omega3,Mood-boosting omega-3
+Breakfast burrito with beans and eggs,Non-Vegetarian,Breakfast,International,all,no,fatigue,protein,High protein wrap
+Shakshuka with whole grain bread,Vegetarian,Breakfast,International,menstrual,no,fatigue|cramps,iron|protein,Iron and protein rich
+Protein bars with nuts and seeds,Vegan,Breakfast,International,all,no,fatigue,protein,Quick protein boost
+Cottage cheese with fruits,Vegetarian,Breakfast,International,all,no,anxiety,protein|calcium,Calming calcium
+Buckwheat pancakes with honey,Vegetarian,Breakfast,International,all,yes,bloating,fiber,Gluten-free option
+Egg white omelette with vegetables,Non-Vegetarian,Breakfast,International,all,no,fatigue,protein,Low-fat protein
+Overnight oats with chia seeds,Vegan,Breakfast,International,luteal,yes,cramps|anxiety,fiber|omega3,Easy prep hormone support
+Smoothie with kale and banana,Vegan,Breakfast,International,menstrual,yes,fatigue|cramps,iron|magnesium,Nutrient-dense smoothie
+Rice cakes with almond butter,Vegetarian,Breakfast,International,all,no,fatigue,energy,Light energy boost
+Whole wheat waffles with berries,Vegetarian,Breakfast,International,all,no,fatigue,fiber,Fiber-rich breakfast
+Dal khichdi with ghee,Vegetarian,Lunch,Indian,all,yes,bloating|fatigue,protein|comfort,Easy to digest comfort food
+Rajma chawal with salad,Vegetarian,Lunch,Indian,menstrual,yes,fatigue|cramps,iron|protein,Iron and protein rich
+Chole bhature with onion salad,Vegetarian,Lunch,Indian,all,no,fatigue,protein,Protein-rich chickpeas
+Palak paneer with roti,Vegetarian,Lunch,Indian,menstrual,yes,fatigue|cramps,iron|calcium,High iron and calcium
+Paneer butter masala with naan,Vegetarian,Lunch,Indian,all,no,fatigue,protein|calcium,Rich and satisfying
+Aloo gobi with chapati,Vegetarian,Lunch,Indian,all,no,fatigue,fiber,Fiber-rich vegetables
+Mixed vegetable curry with rice,Vegetarian,Lunch,Indian,all,yes,bloating,fiber,Nutrient-dense vegetables
+Kadhi pakora with rice,Vegetarian,Lunch,Indian,all,yes,bloating,probiotics,Yogurt-based aids digestion
+Baingan bharta with roti,Vegetarian,Lunch,Indian,all,no,fatigue,fiber,Smoky roasted eggplant
+Malai kofta with naan,Vegetarian,Lunch,Indian,luteal,no,fatigue,protein,Rich and creamy
+Dal tadka with jeera rice,Vegetarian,Lunch,Indian,all,yes,bloating|fatigue,protein,Protein-rich lentils
+Matar paneer with paratha,Vegetarian,Lunch,Indian,all,no,fatigue,protein|calcium,Calcium and protein
+Bhindi masala with roti,Vegetarian,Lunch,Indian,all,yes,bloating,fiber,High fiber vegetable
+Chana masala with bhatura,Vegetarian,Lunch,Indian,menstrual,yes,fatigue,iron|protein,Iron from chickpeas
+Vegetable biryani with raita,Vegetarian,Lunch,Indian,all,yes,bloating,fiber|probiotics,Spiced rice with yogurt
+Paneer tikka masala with naan,Vegetarian,Lunch,Indian,all,no,fatigue,protein|calcium,Grilled paneer in curry
+Sambhar with rice,Vegetarian,Lunch,Indian,all,yes,bloating|fatigue,protein,Lentil-vegetable stew
+Mushroom masala with roti,Vegetarian,Lunch,Indian,all,no,fatigue,protein,Meaty texture plant protein
+Tofu curry with rice,Vegan,Lunch,Indian,all,yes,fatigue,protein,High plant protein
+Vegetable pulao with raita,Vegetarian,Lunch,Indian,all,yes,bloating,fiber|probiotics,One-pot meal
+Aloo matar with puri,Vegetarian,Lunch,Indian,all,no,fatigue,carbs,Comfort food
+Egg curry with rice,Non-Vegetarian,Lunch,Indian,menstrual,no,fatigue|headache,protein|iron,Protein and iron boost
+Chicken curry with rice,Non-Vegetarian,Lunch,Indian,menstrual,no,fatigue,protein|iron,High protein meal
+Butter chicken with naan,Non-Vegetarian,Lunch,Indian,all,no,fatigue,protein,Rich and satisfying
+Fish curry with rice,Non-Vegetarian,Lunch,Indian,luteal,yes,anxiety|depression,omega3|protein,Omega-3 for mood
+Mutton curry with roti,Non-Vegetarian,Lunch,Indian,menstrual,no,fatigue|cramps,iron|protein,High iron content
+Prawn masala with rice,Non-Vegetarian,Lunch,Indian,luteal,yes,anxiety,omega3|protein,Seafood omega-3
+Chicken biryani with raita,Non-Vegetarian,Lunch,Indian,all,no,fatigue,protein,Protein-rich one-pot
+Keema pav with onion salad,Non-Vegetarian,Lunch,Indian,menstrual,no,fatigue,iron|protein,Minced meat high iron
+Tandoori chicken with roti,Non-Vegetarian,Lunch,Indian,all,no,fatigue,protein,Grilled protein
+Fish fry with rice and dal,Non-Vegetarian,Lunch,Indian,luteal,yes,anxiety|depression,omega3,Fried fish with omega-3
+Chicken tikka masala with naan,Non-Vegetarian,Lunch,Indian,all,no,fatigue,protein,Popular protein dish
+Goan fish curry with rice,Non-Vegetarian,Lunch,Indian,luteal,yes,anxiety,omega3,Coconut-based curry
+Lamb rogan josh with rice,Non-Vegetarian,Lunch,Indian,menstrual,no,fatigue|cramps,iron|protein,Rich in iron
+Chicken korma with paratha,Non-Vegetarian,Lunch,Indian,all,no,fatigue,protein,Mild creamy curry
+Egg biryani with raita,Non-Vegetarian,Lunch,Indian,menstrual,no,fatigue,protein|iron,Protein-rich biryani
+Salmon curry with rice,Non-Vegetarian,Lunch,International,luteal,yes,anxiety|depression|cramps,omega3,High omega-3 content
+Grilled chicken with quinoa,Non-Vegetarian,Lunch,International,all,yes,fatigue,protein,Lean protein complete carbs
+Tuna salad wrap,Non-Vegetarian,Lunch,International,luteal,yes,anxiety|depression,omega3,Omega-3 rich wrap
+Chicken Caesar salad,Non-Vegetarian,Lunch,International,all,no,fatigue,protein,Protein with greens
+Beef stir-fry with vegetables,Non-Vegetarian,Lunch,International,menstrual,no,fatigue|cramps,iron|protein,High iron beef
+Grilled fish with roasted vegetables,Non-Vegetarian,Lunch,International,luteal,yes,anxiety,omega3,Light and healthy
+Turkey sandwich with avocado,Non-Vegetarian,Lunch,International,all,yes,fatigue,protein|healthy_fats,Balanced sandwich
+Chicken pasta with marinara sauce,Non-Vegetarian,Lunch,International,all,no,fatigue,protein|carbs,Comfort pasta
+Shrimp tacos with salsa,Non-Vegetarian,Lunch,International,luteal,yes,anxiety,omega3|protein,Light seafood meal
+Grilled salmon with brown rice,Non-Vegetarian,Lunch,International,luteal,yes,anxiety|cramps,omega3,Best omega-3 source
+Chicken quesadilla with vegetables,Non-Vegetarian,Lunch,International,all,no,fatigue,protein,Quick protein meal
+Sushi bowl with salmon,Non-Vegetarian,Lunch,International,luteal,yes,anxiety|depression,omega3,Raw fish omega-3
+Grilled chicken burrito bowl,Non-Vegetarian,Lunch,International,all,no,fatigue,protein|fiber,Complete meal bowl
+Fish and chips with salad,Non-Vegetarian,Lunch,International,all,no,fatigue,omega3|carbs,Comfort food with fish
+Chicken noodle soup with bread,Non-Vegetarian,Lunch,International,all,no,fatigue,protein,Comforting soup
+Tofu Buddha bowl with tahini,Vegan,Lunch,International,all,yes,fatigue,protein|healthy_fats,Plant protein bowl
+Quinoa salad with chickpeas,Vegan,Lunch,International,menstrual,yes,fatigue|cramps,protein|iron,Complete protein iron
+Lentil soup with whole grain bread,Vegan,Lunch,International,menstrual,yes,fatigue,iron|protein,Iron-rich soup
+Falafel wrap with hummus,Vegan,Lunch,International,all,yes,fatigue,protein|fiber,Chickpea protein
+Veggie burger with sweet potato fries,Vegan,Lunch,International,all,no,fatigue,protein|carbs,Plant-based burger
+Black bean tacos with guacamole,Vegan,Lunch,International,all,yes,fatigue,protein|fiber,Protein-rich beans
+Pasta primavera with olive oil,Vegan,Lunch,International,all,no,fatigue,carbs|fiber,Vegetable pasta
+Chickpea curry with brown rice,Vegan,Lunch,International,menstrual,yes,fatigue|cramps,protein|iron,Protein and iron
+Vegetable sushi rolls,Vegan,Lunch,International,all,yes,bloating,fiber,Light and fresh
+Mushroom risotto,Vegetarian,Lunch,International,all,no,fatigue,carbs,Creamy comfort food
+Greek salad with feta cheese,Vegetarian,Lunch,International,all,no,fatigue,calcium,Mediterranean diet
+Caprese sandwich with basil,Vegetarian,Lunch,International,all,no,fatigue,calcium,Fresh mozzarella
+Spinach and ricotta ravioli,Vegetarian,Lunch,International,menstrual,yes,fatigue|cramps,iron|calcium,Iron and calcium
+Margherita pizza with salad,Vegetarian,Lunch,International,all,no,fatigue,calcium|carbs,Classic comfort food
+Vegetable lasagna,Vegetarian,Lunch,International,all,no,fatigue,protein|calcium,Layered pasta dish
+Paneer tikka wrap,Vegetarian,Lunch,International,all,no,fatigue,protein|calcium,Grilled paneer wrap
+Bean burrito with cheese,Vegetarian,Lunch,International,all,yes,fatigue,protein|fiber,Protein-rich wrap
+Mushroom stroganoff with rice,Vegetarian,Lunch,International,all,no,fatigue,protein,Creamy mushroom
+Eggplant parmesan with pasta,Vegetarian,Lunch,International,all,no,fatigue,fiber|calcium,Baked eggplant
+Grilled vegetable wrap,Vegetarian,Lunch,International,all,yes,bloating,fiber,Fiber-rich vegetables
+Cheese enchiladas with beans,Vegetarian,Lunch,International,all,no,fatigue,protein|calcium,Mexican comfort
+Vegetable stir-fry with tofu,Vegan,Lunch,International,all,yes,fatigue,protein,Quick stir-fry
+Minestrone soup with bread,Vegetarian,Lunch,International,all,yes,bloating|fatigue,fiber,Vegetable soup
+Stuffed bell peppers with rice,Vegetarian,Lunch,International,all,yes,fatigue,fiber|protein,Baked peppers
+Veggie pad thai,Vegan,Lunch,International,all,no,fatigue,carbs,Thai noodles
+Mixed dal with brown rice,Vegetarian,Dinner,Indian,all,yes,bloating|fatigue,protein,Multiple lentils
+Palak dal with roti,Vegetarian,Dinner,Indian,menstrual,yes,fatigue|cramps,iron|protein,Spinach and lentils
+Moong dal tadka with rice,Vegetarian,Dinner,Indian,all,yes,bloating,protein,Light protein dinner
+Chana dal with jeera rice,Vegetarian,Dinner,Indian,all,yes,fatigue,protein|fiber,Split chickpeas
+Aloo palak with roti,Vegetarian,Dinner,Indian,menstrual,yes,fatigue,iron,Spinach and potato
+Lauki sabzi with chapati,Vegetarian,Dinner,Indian,all,yes,bloating,fiber,Light bottle gourd
+Vegetable khichdi with curd,Vegetarian,Dinner,Indian,all,yes,bloating,protein|probiotics,Comfort one-pot
+Masoor dal with rice,Vegetarian,Dinner,Indian,menstrual,yes,fatigue|cramps,iron|protein,Red lentils high iron
+Toor dal with rice,Vegetarian,Dinner,Indian,all,yes,fatigue,protein,Yellow lentils
+Methi aloo with roti,Vegetarian,Dinner,Indian,luteal,yes,cramps|bloating,iron|fiber,Fenugreek benefits
+Pumpkin sabzi with chapati,Vegetarian,Dinner,Indian,all,yes,bloating,fiber|vitamins,Nutritious vegetable
+Cabbage sabzi with roti,Vegetarian,Dinner,Indian,all,yes,bloating,fiber,Fiber-rich cruciferous
+Beetroot curry with rice,Vegetarian,Dinner,Indian,menstrual,yes,fatigue,iron,Blood-building beetroot
+Ridge gourd curry with roti,Vegetarian,Dinner,Indian,all,yes,bloating,fiber,Light vegetable
+Karela sabzi with chapati,Vegetarian,Dinner,Indian,luteal,yes,irregularity,blood_sugar,Blood sugar regulation
+Tomato dal with rice,Vegetarian,Dinner,Indian,all,no,fatigue,protein|vitamin_c,Lentils with tomato
+Drumstick curry with rice,Vegetarian,Dinner,Indian,all,yes,fatigue,calcium|iron,Nutrient-dense vegetable
+Capsicum masala with roti,Vegetarian,Dinner,Indian,all,no,fatigue,vitamin_c,Bell pepper curry
+Soya chunks curry with rice,Vegetarian,Dinner,Indian,all,no,fatigue,protein,High plant protein
+Dahi vada with salad,Vegetarian,Dinner,Indian,all,yes,bloating,probiotics,Yogurt-based light
+Grilled fish with vegetables,Non-Vegetarian,Dinner,Indian,luteal,yes,anxiety|depression,omega3,Simple grilled fish
+Chicken stew with rice,Non-Vegetarian,Dinner,Indian,all,no,fatigue,protein,Light chicken stew
+Egg masala with roti,Non-Vegetarian,Dinner,Indian,menstrual,no,fatigue|headache,protein|iron,Protein-rich eggs
+Fish tikka with salad,Non-Vegetarian,Dinner,Indian,luteal,yes,anxiety,omega3,Grilled fish protein
+Chicken soup with vegetables,Non-Vegetarian,Dinner,Indian,all,no,fatigue,protein,Comforting soup
+Prawn curry with rice,Non-Vegetarian,Dinner,Indian,luteal,yes,anxiety,omega3|protein,Light seafood
+Mutton soup with bread,Non-Vegetarian,Dinner,Indian,menstrual,no,fatigue|cramps,iron,Iron-rich broth
+Grilled chicken with dal,Non-Vegetarian,Dinner,Indian,all,no,fatigue,protein,Balanced meal
+Fish curry with vegetable,Non-Vegetarian,Dinner,Indian,luteal,yes,anxiety|depression,omega3,Light fish curry
+Egg bhurji with chapati,Non-Vegetarian,Dinner,Indian,menstrual,no,fatigue,protein|iron,Quick protein meal
+Chicken curry light,Non-Vegetarian,Dinner,Indian,all,no,fatigue,protein,Lighter version curry
+Grilled salmon with asparagus,Non-Vegetarian,Dinner,International,luteal,yes,anxiety|cramps|depression,omega3,Best dinner omega-3
+Baked chicken with sweet potato,Non-Vegetarian,Dinner,International,all,no,fatigue,protein|carbs,Balanced plate
+Turkey meatballs with zucchini noodles,Non-Vegetarian,Dinner,International,all,yes,fatigue,protein,Low-carb protein
+Grilled shrimp with quinoa,Non-Vegetarian,Dinner,International,luteal,yes,anxiety,omega3|protein,Light seafood dinner
+Chicken breast with broccoli,Non-Vegetarian,Dinner,International,all,no,fatigue,protein|calcium,Simple healthy meal
+Tuna steak with green beans,Non-Vegetarian,Dinner,International,luteal,yes,anxiety|depression,omega3,Omega-3 rich tuna
+Fish tacos with cabbage slaw,Non-Vegetarian,Dinner,International,luteal,yes,anxiety,omega3,Light fish meal
+Beef and vegetable stir-fry,Non-Vegetarian,Dinner,International,menstrual,no,fatigue|cramps,iron|protein,High iron beef
+Chicken fajitas with peppers,Non-Vegetarian,Dinner,International,all,no,fatigue,protein,Tex-Mex dinner
+Baked cod with roasted vegetables,Non-Vegetarian,Dinner,International,luteal,yes,anxiety,omega3,Mild white fish
+Grilled lamb chops with salad,Non-Vegetarian,Dinner,International,menstrual,no,fatigue|cramps,iron|protein,Iron-rich lamb
+Chicken stir-fry with vegetables,Non-Vegetarian,Dinner,International,all,no,fatigue,protein,Quick weeknight meal
+Salmon poke bowl,Non-Vegetarian,Dinner,International,luteal,yes,anxiety|depression,omega3,Hawaiian bowl
+Turkey chili with beans,Non-Vegetarian,Dinner,International,all,yes,fatigue,protein|fiber,Hearty comfort food
+Grilled tilapia with rice,Non-Vegetarian,Dinner,International,all,no,fatigue,protein,Mild fish dinner
+Lentil dal with vegetables,Vegan,Dinner,International,menstrual,yes,fatigue|cramps,iron|protein,Plant iron and protein
+Tofu stir-fry with brown rice,Vegan,Dinner,International,all,yes,fatigue,protein,High plant protein
+Black bean soup,Vegan,Dinner,International,all,yes,fatigue,protein|fiber,Protein-rich soup
+Chickpea pasta with marinara,Vegan,Dinner,International,all,yes,fatigue,protein,High-protein pasta
+Vegetable curry with rice,Vegan,Dinner,International,all,yes,bloating,fiber,Mixed vegetable curry
+Quinoa stuffed peppers,Vegan,Dinner,International,all,yes,fatigue,protein,Complete protein meal
+Vegan chili with cornbread,Vegan,Dinner,International,all,yes,fatigue,protein|fiber,Hearty plant meal
+Buddha bowl with tahini dressing,Vegan,Dinner,International,all,yes,fatigue,protein|healthy_fats,Complete meal bowl
+Sweet potato and chickpea curry,Vegan,Dinner,International,luteal,yes,cramps,fiber|complex_carbs,Hormone-supporting carbs
+Mushroom and barley soup,Vegan,Dinner,International,all,no,fatigue,fiber,Hearty soup
+Vegetable pad see ew,Vegan,Dinner,International,all,no,fatigue,carbs,Thai flat noodles
+Zucchini noodles with tomato sauce,Vegan,Dinner,International,all,yes,bloating,fiber,Low-carb option
+Roasted vegetable quinoa bowl,Vegan,Dinner,International,all,yes,fatigue,protein|fiber,Nutrient-dense bowl
+Spinach and lentil soup,Vegan,Dinner,International,menstrual,yes,fatigue|cramps,iron|protein,Iron-rich dinner
+Cauliflower rice stir-fry,Vegan,Dinner,International,all,yes,bloating,fiber,Low-carb vegetables
+Vegetable fried rice,Vegetarian,Dinner,International,all,no,fatigue,carbs,Quick comfort meal
+Cheese and vegetable quesadilla,Vegetarian,Dinner,International,all,no,fatigue,protein|calcium,Quick dinner
+Paneer tikka bowl,Vegetarian,Dinner,International,all,no,fatigue,protein|calcium,Grilled paneer bowl
+Vegetable couscous,Vegetarian,Dinner,International,all,no,fatigue,fiber,Mediterranean grain
+Spinach and cheese stuffed shells,Vegetarian,Dinner,International,menstrual,yes,fatigue|cramps,iron|calcium,Iron and calcium
+Eggplant curry with rice,Vegetarian,Dinner,International,all,yes,bloating,fiber,Fiber-rich curry
+Mushroom barley risotto,Vegetarian,Dinner,International,all,no,fatigue,fiber,Creamy comfort food
+Vegetable ramen with egg,Non-Vegetarian,Dinner,International,all,no,fatigue,protein,Comforting noodles
+Greek lentil soup,Vegan,Dinner,International,menstrual,yes,fatigue,iron|protein,Mediterranean lentils
+Roasted almonds,Vegan,Snack,International,all,yes,anxiety|cramps,magnesium,Magnesium-rich nuts
+Walnuts,Vegan,Snack,International,luteal,yes,anxiety|depression,omega3,Brain-healthy omega-3
+Dark chocolate 70%,Vegan,Snack,International,luteal,yes,cramps|mood_swings,magnesium,Mood-boosting magnesium
+Dates with almond butter,Vegan,Snack,International,menstrual,no,fatigue|cramps,iron|energy,Natural energy boost
+Mixed fruit salad,Vegan,Snack,International,all,no,fatigue,vitamins,Vitamin-rich fruits
+Apple slices with peanut butter,Vegetarian,Snack,International,all,no,fatigue,fiber|protein,Balanced snack
+Carrot sticks with hummus,Vegan,Snack,International,all,yes,bloating,fiber,Fiber-rich vegetables
+Greek yogurt with berries,Vegetarian,Snack,International,all,yes,anxiety,protein|probiotics,Calming probiotics
+Cottage cheese with pineapple,Vegetarian,Snack,International,all,no,fatigue,protein|calcium,Protein snack
+Roasted chickpeas,Vegan,Snack,Indian,all,yes,fatigue,protein|fiber,Crunchy protein
+Makhana roasted with spices,Vegetarian,Snack,Indian,all,yes,anxiety,magnesium,Fox nuts low calorie
+Coconut water,Vegan,Snack,International,all,yes,bloating,electrolytes,Hydrating and de-bloating
+Trail mix with nuts and seeds,Vegan,Snack,International,all,yes,fatigue,healthy_fats|protein,Energy-boosting mix
+Sunflower seeds,Vegan,Snack,International,all,yes,anxiety,magnesium,Magnesium and vitamin E
+Pumpkin seeds,Vegan,Snack,International,all,yes,cramps|anxiety,magnesium|zinc,Zinc for hormones
+Rice cakes with avocado,Vegan,Snack,International,luteal,yes,anxiety,healthy_fats,Hormone-supporting fats
+Banana,Vegan,Snack,International,menstrual,no,cramps|fatigue,magnesium|potassium,Natural cramp relief
+Smoothie with spinach and berries,Vegan,Snack,International,menstrual,yes,fatigue,iron|vitamins,Iron-rich smoothie
+Energy balls with dates and nuts,Vegan,Snack,International,all,no,fatigue,energy,Natural energy boost
+Protein bar with nuts,Vegan,Snack,International,all,no,fatigue,protein,Quick protein
+Edamame with sea salt,Vegan,Snack,International,all,yes,fatigue,protein,Plant protein snack
+Celery sticks with almond butter,Vegan,Snack,International,all,yes,bloating,fiber,Hydrating and filling
+Cherry tomatoes with mozzarella,Vegetarian,Snack,International,all,no,fatigue,calcium,Caprese snack
+Hard boiled eggs,Non-Vegetarian,Snack,International,menstrual,no,fatigue|headache,protein|iron,Portable protein
+String cheese,Vegetarian,Snack,International,all,no,anxiety,calcium,Calming calcium
+Seaweed snacks,Vegan,Snack,International,all,yes,fatigue,iodine,Thyroid support
+Chia seed pudding,Vegan,Snack,International,luteal,yes,cramps|anxiety,omega3|calcium,Anti-inflammatory
+Popcorn air-popped with herbs,Vegan,Snack,International,all,yes,bloating,fiber,Low-calorie fiber
+Frozen grapes,Vegan,Snack,International,all,no,fatigue,antioxidants,Refreshing and sweet
+Cucumber slices with lime,Vegan,Snack,International,all,yes,bloating,hydration,Hydrating vegetable
+Orange slices,Vegan,Snack,International,all,no,fatigue,vitamin_c,Vitamin C boost
+Kiwi fruit,Vegan,Snack,International,all,yes,bloating,fiber|vitamin_c,Digestive enzyme
+Watermelon cubes,Vegan,Snack,International,all,yes,bloating,hydration,Hydrating fruit
+Papaya slices,Vegan,Snack,International,all,yes,bloating,digestive_enzymes,Aids digestion
+Pomegranate seeds,Vegan,Snack,International,menstrual,yes,fatigue,iron|antioxidants,Blood-building fruit
+Blueberries,Vegan,Snack,International,all,yes,anxiety,antioxidants,Brain-healthy berries
+Strawberries,Vegan,Snack,International,all,no,fatigue,vitamin_c,Vitamin C rich
+Cashews,Vegan,Snack,International,all,yes,anxiety,magnesium,Mood-supporting nuts
+Pistachios,Vegan,Snack,International,all,yes,fatigue,protein|iron,Protein-rich nuts
+Brazil nuts,Vegan,Snack,International,all,yes,mood_swings,selenium,Selenium for mood
+Peanut chikki,Vegetarian,Snack,Indian,all,no,fatigue,protein|iron,Traditional energy bar
+Roasted peanuts,Vegan,Snack,Indian,all,no,fatigue,protein,High protein snack
+Murmura chaat,Vegan,Snack,Indian,all,no,fatigue,carbs,Puffed rice snack
+Dhokla,Vegetarian,Snack,Indian,all,yes,bloating,protein|probiotics,Fermented chickpea cake
+Idli bites with chutney,Vegetarian,Snack,Indian,all,yes,bloating,probiotics,Mini fermented cakes
+Vegetable pakora,Vegetarian,Snack,Indian,all,no,fatigue,fiber,Vegetable fritters
+Samosa with chutney,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Traditional snack
+Namkeen mix,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Savory snack mix
+Masala peanuts,Vegan,Snack,Indian,all,no,fatigue,protein,Spiced peanuts
+Banana chips,Vegan,Snack,Indian,all,no,fatigue,energy,Kerala style chips
+Tapioca chips,Vegan,Snack,Indian,all,no,fatigue,carbs,Root vegetable chips
+Sweet potato chaat,Vegan,Snack,Indian,luteal,yes,cramps,complex_carbs,Hormone-supporting carbs
+Fruit chaat with chaat masala,Vegan,Snack,Indian,all,no,fatigue,vitamins,Spiced fruit salad
+Sprouts salad,Vegan,Snack,Indian,menstrual,yes,fatigue,protein|iron,Protein-rich sprouts
+Moong dal sundal,Vegan,Snack,Indian,all,yes,fatigue,protein,South Indian protein snack
+Chana sundal,Vegan,Snack,Indian,all,yes,fatigue,protein|fiber,Chickpea snack
+Upma kozhukattai,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Steamed dumplings
+Veg spring rolls,Vegetarian,Snack,Indian,all,no,fatigue,fiber,Indo-Chinese snack
+Paneer tikka,Vegetarian,Snack,Indian,all,no,fatigue,protein|calcium,Grilled paneer cubes
+Cheese balls,Vegetarian,Snack,Indian,all,no,fatigue,protein|calcium,Fried cheese snack
+Aloo tikki,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Potato patties
+Paneer pakora,Vegetarian,Snack,Indian,all,no,fatigue,protein|calcium,Fried paneer
+Masala corn,Vegan,Snack,Indian,all,no,fatigue,fiber,Spiced corn kernels
+Khakra with pickle,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Thin crispy crackers
+Thepla chips,Vegetarian,Snack,Indian,all,no,fatigue,fiber,Fenugreek crackers
+Rice murukku,Vegetarian,Snack,Indian,all,no,fatigue,carbs,South Indian savory
+Chakli,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Spiral savory snack
+Mathri,Vegetarian,Snack,Indian,all,no,fatigue,carbs,Flaky savory biscuit
+Til ladoo,Vegetarian,Snack,Indian,all,yes,cramps,calcium,Sesame seed balls
+Peanut ladoo,Vegetarian,Snack,Indian,all,no,fatigue,protein,Peanut energy balls
+Coconut ladoo,Vegetarian,Snack,Indian,all,no,fatigue,energy,Sweet coconut balls
+Besan ladoo,Vegetarian,Snack,Indian,all,no,fatigue,protein,Chickpea flour sweet
+Rice pudding small bowl,Vegetarian,Snack,Indian,all,no,fatigue,carbs|calcium,Traditional sweet
+Beetroot halwa,Vegetarian,Snack,Indian,menstrual,yes,fatigue,iron,Iron-rich sweet
+Carrot halwa small bowl,Vegetarian,Snack,Indian,all,no,fatigue,vitamins,Vitamin A rich sweet
+Protein shake with banana,Vegetarian,Snack,International,all,no,fatigue,protein,Post-workout shake
+Green smoothie with kale,Vegan,Snack,International,menstrual,yes,fatigue|cramps,iron|magnesium,Nutrient-dense smoothie
+Berry smoothie,Vegan,Snack,International,all,yes,fatigue,antioxidants,Antioxidant-rich drink
+Mango smoothie,Vegan,Snack,International,all,no,fatigue,vitamins,Vitamin A and C
+Pineapple mint smoothie,Vegan,Snack,International,all,yes,bloating,digestive_enzymes,Anti-bloating smoothie
+Cucumber mint juice,Vegan,Snack,International,all,yes,bloating,hydration,Cooling and hydrating
+Beetroot juice,Vegan,Snack,International,menstrual,yes,fatigue,iron,Blood-building juice
+Carrot juice,Vegan,Snack,International,all,no,fatigue,vitamin_a,Eye health juice
+Orange juice fresh,Vegan,Snack,International,all,no,fatigue,vitamin_c,Vitamin C boost
+Watermelon juice,Vegan,Snack,International,all,yes,bloating,hydration,Hydrating juice
+Pomegranate juice,Vegan,Snack,International,menstrual,yes,fatigue,iron|antioxidants,Blood health juice
+ABC juice apple beetroot carrot,Vegan,Snack,International,menstrual,yes,fatigue,iron|vitamins,Detox juice
+Ginger lemon tea,Vegan,Snack,International,all,yes,cramps|nausea,anti_inflammatory,Digestive tea
+Chamomile tea,Vegan,Snack,International,all,yes,anxiety|insomnia,calming,Calming herbal tea
+Peppermint tea,Vegan,Snack,International,all,yes,bloating,digestive,Digestive tea
+Green tea,Vegan,Snack,International,all,yes,fatigue,antioxidants,Antioxidant tea
+Tulsi tea,Vegan,Snack,Indian,all,yes,anxiety|stress,adaptogen,Stress-relief tea
+Fennel seed tea,Vegan,Snack,International,all,yes,bloating,digestive,Anti-bloating tea
+Cinnamon tea,Vegan,Snack,International,luteal,yes,irregularity,blood_sugar,Blood sugar regulation
+Turmeric milk golden milk,Vegetarian,Snack,Indian,all,yes,cramps|inflammation,anti_inflammatory,Anti-inflammatory drink
+Buttermilk with spices,Vegetarian,Snack,Indian,all,yes,bloating,probiotics,Cooling probiotic drink
+Lassi plain,Vegetarian,Snack,Indian,all,yes,bloating,probiotics,Yogurt drink
+Lassi mango,Vegetarian,Snack,Indian,all,no,fatigue,probiotics,Sweet yogurt drink
+Jaljeera,Vegan,Snack,Indian,all,yes,bloating,digestive,Cumin water digestive
+Nimbu pani lemonade,Vegan,Snack,Indian,all,yes,bloating,vitamin_c|hydration,Refreshing electrolyte drink
+Aam panna raw mango drink,Vegan,Snack,Indian,all,yes,fatigue,vitamin_c|electrolytes,Summer cooler with iron
+Bael sherbet,Vegan,Snack,Indian,all,yes,bloating,digestive,Digestive fruit drink

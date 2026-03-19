@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CycleNutri - Home</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container simple-landing-shell">
+        <header class="simple-landing-header">
+            <h1>CycleNutri</h1>
+            <p class="tagline">A menstrual cycle tracking and nutrition support web app.</p>
+        </header>
+
+        <main class="welcome-section simple-welcome-section">
+            <div class="welcome-card simple-welcome-card">
+                <h2>Welcome to CycleNutri</h2>
+                <p class="intro-text simple-intro-text">
+                    This project helps users track their cycle, log symptoms, record lifestyle habits,
+                    and view simple irregularity insights with nutrition recommendations.
+                </p>
+
+                <div class="features-grid simple-features-grid">
+                    <div class="feature-box simple-feature-box">
+                        <h3>Cycle Tracking</h3>
+                        <p>Record period dates and basic cycle details.</p>
+                    </div>
+                    <div class="feature-box simple-feature-box">
+                        <h3>Symptoms</h3>
+                        <p>Log physical, emotional, and sleep-related symptoms.</p>
+                    </div>
+                    <div class="feature-box simple-feature-box">
+                        <h3>Dashboard</h3>
+                        <p>View phase, irregularity status, and cycle summary.</p>
+                    </div>
+                    <div class="feature-box simple-feature-box">
+                        <h3>Nutrition</h3>
+                        <p>Get meal suggestions based on cycle phase and symptoms.</p>
+                    </div>
+                </div>
+
+                <div class="cta-buttons simple-cta-buttons">
+                    <a href="/login" class="btn btn-primary">Login</a>
+                    <a href="/register" class="btn btn-secondary">Register</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>CycleNutri &copy; 2024</p>
+        </footer>
+    </div>
+</body>
+</html>

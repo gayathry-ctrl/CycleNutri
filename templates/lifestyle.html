@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lifestyle - CycleNutri</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-brand">CycleNutri</div>
+            <div class="nav-links">
+                <a href="/dashboard">Dashboard</a>
+                <a href="/cycle">Cycle</a>
+                <a href="/symptoms">Symptoms</a>
+                <a href="/lifestyle" class="active">Lifestyle</a>
+                <a href="/history">History</a>
+                <a href="/logout" class="logout-btn">Logout</a>
+            </div>
+        </nav>
+
+        <main class="form-section">
+            <div class="form-card polished-form-card wide-form-card">
+                <div class="step-header polished-step-header">
+                    <span class="step-pill">Step 3 of 3</span>
+                    <h2>Lifestyle</h2>
+                    <p class="description">Add a few daily habits.</p>
+                </div>
+
+                <div id="message" class="message hidden"></div>
+
+                <form id="lifestyleForm">
+                    <section class="form-panel">
+                        <div class="panel-heading"><div><h3>Sleep and Stress</h3></div></div>
+                        <div class="polished-form-grid lifestyle-grid-tight">
+                            <div class="form-group">
+                                <label for="sleep_hours">Sleep (hours) *</label>
+                                <input type="number" id="sleep_hours" name="sleep_hours" min="2" max="12" step="0.5" value="7" required class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="stress">Stress *</label>
+                                <select id="stress" name="stress" class="form-control" required>
+                                    <option value="">Select...</option>
+                                    <option value="0">Low</option>
+                                    <option value="1">Moderate</option>
+                                    <option value="2">High</option>
+                                    <option value="3">Very High</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="form-panel">
+                        <div class="panel-heading"><div><h3>Habits</h3></div></div>
+                        <div class="polished-form-grid lifestyle-grid-tight">
+                            <div class="form-group">
+                                <label for="exercise">Exercise *</label>
+                                <select id="exercise" name="exercise" class="form-control" required>
+                                    <option value="">Select...</option>
+                                    <option value="0">Sedentary</option>
+                                    <option value="1">Light</option>
+                                    <option value="2">Moderate</option>
+                                    <option value="3">Active</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="water_intake">Water (glasses/day) *</label>
+                                <input type="number" id="water_intake" name="water_intake" min="0" max="15" value="8" required class="form-control">
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="form-panel split-panel">
+                        <div>
+                            <div class="panel-heading small-panel-heading"><div><h3>Diet</h3></div></div>
+                            <div class="form-group">
+                                <label for="diet_type">Diet Type *</label>
+                                <select id="diet_type" name="diet_type" class="form-control" required>
+                                    <option value="">Select...</option>
+                                    <option value="regular">Regular</option>
+                                    <option value="vegetarian">Vegetarian</option>
+                                    <option value="vegan">Vegan</option>
+                                    <option value="pescatarian">Pescatarian</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="panel-heading small-panel-heading"><div><h3>Optional</h3></div></div>
+                            <div class="polished-form-grid optional-habits-grid">
+                                <div class="form-group">
+                                    <label for="caffeine">Caffeine</label>
+                                    <input type="number" id="caffeine" name="caffeine" min="0" max="10" value="1" class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label for="alcohol">Alcohol</label>
+                                    <input type="number" id="alcohol" name="alcohol" min="0" max="20" value="0" class="form-control">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <button type="submit" class="btn btn-primary btn-block polished-submit-btn">Save</button>
+                </form>
+
+                <div class="form-nav polished-form-nav">
+                    <p><a href="/symptoms">Previous: Symptoms</a></p>
+                    <p>Next: <a href="/dashboard">Dashboard</a></p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>CycleNutri &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/lifestyle.js') }}"></script>
+</body>
+</html>

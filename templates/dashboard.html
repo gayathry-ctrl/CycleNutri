@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CycleNutri</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-brand">CycleNutri</div>
+            <div class="nav-links">
+                <a href="/dashboard" class="active">Dashboard</a>
+                <a href="/cycle">Cycle</a>
+                <a href="/symptoms">Symptoms</a>
+                <a href="/lifestyle">Lifestyle</a>
+                <a href="/history">History</a>
+                <a href="/logout" class="logout-btn">Logout</a>
+            </div>
+        </nav>
+
+        <main class="dashboard-section">
+            <div class="welcome-message">
+                <h2>Welcome, <span id="userName">User</span>!</h2>
+                <p>Track your cycle and get personalized recommendations.</p>
+            </div>
+
+            <section class="dashboard-overview" id="dashboardOverview">
+                <div class="overview-card">
+                    <span class="overview-label">Current phase</span>
+                    <strong id="overviewPhase">-</strong>
+                    <p id="overviewPhaseNote">Your latest cycle phase appears here.</p>
+                </div>
+                <div class="overview-card">
+                    <span class="overview-label">Next period</span>
+                    <strong id="overviewNextPeriod">-</strong>
+                    <p id="overviewNextPeriodNote">Prediction updates after cycle entries.</p>
+                </div>
+                <div class="overview-card">
+                    <span class="overview-label">Cycle status</span>
+                    <strong id="overviewStatus">-</strong>
+                    <p id="overviewStatusNote">Your latest irregularity analysis appears here.</p>
+                </div>
+                <div class="overview-card">
+                    <span class="overview-label">Stability score</span>
+                    <strong id="overviewScore">-</strong>
+                    <p id="overviewScoreNote">Based on your latest cycle pattern.</p>
+                </div>
+            </section>
+
+            <div class="calendar-card compact-calendar-card cleaner-calendar-card">
+                <div class="calendar-card-header simple-header">
+                    <h3>Period Calendar</h3>
+                    <button id="jumpToday" class="btn btn-secondary calendar-jump-btn" type="button">Today</button>
+                </div>
+
+                <div id="predictionBanner" class="prediction-banner hidden">
+                    <span id="predictionText"></span>
+                </div>
+
+                <div class="calendar-layout cleaner-layout">
+                    <div class="calendar-shell compact-shell cleaner-shell">
+                        <div class="calendar-header">
+                            <button id="prevMonth" aria-label="Previous month">&lt;</button>
+                            <h4 id="calendarMonthYear"></h4>
+                            <button id="nextMonth" aria-label="Next month">&gt;</button>
+                        </div>
+
+                        <div class="calendar-weekdays">
+                            <div>Sun</div>
+                            <div>Mon</div>
+                            <div>Tue</div>
+                            <div>Wed</div>
+                            <div>Thu</div>
+                            <div>Fri</div>
+                            <div>Sat</div>
+                        </div>
+
+                        <div id="calendarDays" class="calendar-days"></div>
+
+                        <div class="calendar-legend compact-legend cleaner-legend">
+                            <span><span class="dot period"></span> Logged</span>
+                            <span><span class="dot predicted"></span> Predicted</span>
+                            <span><span class="dot selected"></span> Selected</span>
+                            <span><span class="dot today"></span> Today</span>
+                        </div>
+                    </div>
+
+                    <aside class="calendar-sidebar cleaner-sidebar">
+                        <div class="calendar-panel-card">
+                            <div class="selected-date-top cleaner-selected-top">
+                                <div>
+                                    <p class="sidebar-label">Selected Date</p>
+                                    <h4 id="selectedDateTitle">-</h4>
+                                </div>
+                                <div id="selectedDateBadge" class="date-status-pill status-empty">No data</div>
+                            </div>
+
+                            <p id="selectedDateSummary" class="selected-date-summary">Choose a date to inspect or log.</p>
+                            <ul id="selectedDateFacts" class="insight-list compact-list cleaner-facts"></ul>
+
+                            <div id="calendarMessage" class="message hidden"></div>
+
+                            <form id="calendarLogForm" class="cleaner-calendar-form">
+                                <div class="calendar-form-grid cleaner-form-grid">
+                                    <div class="form-group">
+                                        <label for="calendarStartDate">Start</label>
+                                        <input type="date" id="calendarStartDate" class="form-control" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="calendarEndDate">End</label>
+                                        <input type="date" id="calendarEndDate" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="form-group compact-note-group">
+                                    <label for="calendarNotes">Note</label>
+                                    <input type="text" id="calendarNotes" class="form-control" placeholder="Optional note">
+                                </div>
+                                <div class="calendar-form-actions cleaner-form-actions">
+                                    <button type="submit" class="btn btn-primary">Save</button>
+                                    <button type="button" id="useSelectedDate" class="btn btn-secondary">Use selected</button>
+                                </div>
+                            </form>
+
+                            <div class="mini-log-section">
+                                <p class="sidebar-label">Recent Logs</p>
+                                <div id="recentPeriodsList" class="recent-periods-list compact-recent-list"></div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+
+            <div id="loadingSpinner" class="loading-spinner hidden">
+                <div class="spinner"></div>
+                <p>Loading your data...</p>
+            </div>
+
+            <div id="dashboardContent" class="dashboard-content hidden">
+                <div class="dashboard-primary-grid">
+                    <div class="info-card phase-card">
+                        <div class="card-kicker">Cycle insight</div>
+                        <h3>Current Cycle Phase</h3>
+                        <div class="phase-display">
+                            <div class="phase-icon" id="phaseIcon">Cycle</div>
+                            <div class="phase-info">
+                                <h2 id="currentPhase">Menstrual Phase</h2>
+                                <p id="phaseDescription"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card prediction-card">
+                        <div class="card-kicker">Pattern check</div>
+                        <h3>Irregularity Prediction</h3>
+                        <div class="prediction-display compact-prediction-display">
+                            <div id="predictionBadge" class="prediction-badge">Regular</div>
+                            <p id="predictionExplanation"></p>
+                        </div>
+                        <div id="predictionDetails" class="prediction-details hidden compact-prediction-details">
+                            <div class="detail-item prediction-focus-card">
+                                <span class="detail-label">Cycle stability score</span>
+                                <strong id="stabilityScore">-</strong>
+                            </div>
+                            <div class="trust-note" id="trustNote"></div>
+                            <ul id="predictionHighlights" class="insight-list compact-list cleaner-facts"></ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-secondary-grid">
+                    <div class="info-card nutrition-card">
+                        <div class="card-kicker">Food support</div>
+                        <h3>Nutrition Recommendations</h3>
+                        <div id="nutritionContent"></div>
+                    </div>
+
+                    <div class="dashboard-side-stack">
+                        <div class="info-card cravings-card" id="cravingsCard" style="display:none;">
+                            <div class="card-kicker">Craving help</div>
+                            <h3>Healthy Alternatives</h3>
+                            <p>You mentioned craving: <strong id="userCraving"></strong></p>
+                            <div id="alternativesContent"></div>
+                        </div>
+
+                        <div class="quick-actions">
+                            <div class="card-kicker">Keep tracking</div>
+                            <h3>Quick Actions</h3>
+                            <div class="action-buttons">
+                                <a href="/cycle" class="btn btn-secondary">Update Cycle Data</a>
+                                <a href="/symptoms" class="btn btn-secondary">Log Symptoms</a>
+                                <a href="/lifestyle" class="btn btn-secondary">Update Lifestyle</a>
+                                <a href="/history" class="btn btn-primary">View History</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>CycleNutri &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>

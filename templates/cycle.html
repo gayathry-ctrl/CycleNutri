@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cycle Tracking - CycleNutri</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-brand">CycleNutri</div>
+            <div class="nav-links">
+                <a href="/dashboard">Dashboard</a>
+                <a href="/cycle" class="active">Cycle</a>
+                <a href="/symptoms">Symptoms</a>
+                <a href="/lifestyle">Lifestyle</a>
+                <a href="/history">History</a>
+                <a href="/logout" class="logout-btn">Logout</a>
+            </div>
+        </nav>
+
+        <main class="form-section">
+            <div class="form-card enhanced-cycle-card polished-form-card">
+                <div class="step-header polished-step-header">
+                    <span class="step-pill">Step 1 of 3</span>
+                    <h2>Track Your Cycle</h2>
+                    <p class="description">Add your cycle details.</p>
+                </div>
+
+                <div id="message" class="message hidden"></div>
+
+                <form id="cycleForm">
+                    <section class="form-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Cycle Details</h3>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="last_period_date">Last Period Start Date *</label>
+                            <input type="date" id="last_period_date" name="last_period_date" required class="form-control">
+                        </div>
+
+                        <div class="cycle-form-grid polished-form-grid">
+                            <div class="form-group">
+                                <label for="cycle_length">Cycle Length (days) *</label>
+                                <input type="number" id="cycle_length" name="cycle_length" min="21" max="45" value="28" required class="form-control">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="period_duration">Period Duration (days) *</label>
+                                <input type="number" id="period_duration" name="period_duration" min="2" max="10" value="5" required class="form-control">
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="form-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Regularity</h3>
+                            </div>
+                        </div>
+
+                        <div class="regularity-grid polished-regularity-grid">
+                            <label class="radio-option regularity-card polished-choice-card">
+                                <input type="radio" name="regularity" value="Regular" required>
+                                <span class="radio-label"><strong>Regular</strong><small>Usually on time.</small></span>
+                            </label>
+                            <label class="radio-option regularity-card polished-choice-card">
+                                <input type="radio" name="regularity" value="Slightly Irregular">
+                                <span class="radio-label"><strong>Slightly Irregular</strong><small>Sometimes early or late.</small></span>
+                            </label>
+                            <label class="radio-option regularity-card polished-choice-card">
+                                <input type="radio" name="regularity" value="Irregular">
+                                <span class="radio-label"><strong>Irregular</strong><small>Changes often.</small></span>
+                            </label>
+                        </div>
+                    </section>
+
+                    <button type="submit" class="btn btn-primary btn-block polished-submit-btn">Continue</button>
+                </form>
+            </div>
+        </main>
+
+        <footer>
+            <p>CycleNutri &copy; 2024</p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/cycle.js') }}"></script>
+</body>
+</html>
